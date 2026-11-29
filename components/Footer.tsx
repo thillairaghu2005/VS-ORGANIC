@@ -21,10 +21,10 @@ import {
 } from "lucide-react";
 
 interface FooterProps {
-  onOpenEnquiry: (defaultProduct?: string) => void;
+  onOpenEnquiry?: (defaultProduct?: string) => void;
 }
 
-export default function Footer({ onOpenEnquiry }: FooterProps) {
+export default function Footer({ onOpenEnquiry }: FooterProps = {}) {
   const { language } = useLanguage();
   const isTa = language === "ta";
 
@@ -465,12 +465,14 @@ export default function Footer({ onOpenEnquiry }: FooterProps) {
                   </a>
                 </li>
                 <li>
-                  <button
-                    onClick={() => onOpenEnquiry("15kg Commercial Tin Wholesale")}
-                    style={{ background: "none", border: "none", padding: 0, textAlign: "left", fontSize: "12.5px", color: "#9E6F1B", fontWeight: 700, cursor: "pointer" }}
+                  <a
+                    href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20order%2015kg%20commercial%20tins."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ fontSize: "12.5px", color: "#9E6F1B", fontWeight: 700, textDecoration: "none" }}
                   >
-                    {isTa ? "15kg வணிக டின் மொத்த சப்ளை →" : "15kg / 16L Bulk Tins →"}
-                  </button>
+                    {isTa ? "15kg வணிக டின் நேரடி ஆர்டர் →" : "15kg / 16L Bulk Tins on WhatsApp →"}
+                  </a>
                 </li>
               </ul>
             </div>
@@ -497,12 +499,14 @@ export default function Footer({ onOpenEnquiry }: FooterProps) {
                   </a>
                 </li>
                 <li>
-                  <button
-                    onClick={() => onOpenEnquiry("Wholesale Supply")}
-                    style={{ background: "none", border: "none", padding: 0, textAlign: "left", fontSize: "12.5px", color: "#555750", cursor: "pointer" }}
+                  <a
+                    href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20enquire%20about%20orders%20and%20rates."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ fontSize: "12.5px", color: "#555750", textDecoration: "none" }}
                   >
-                    {isTa ? "B2B மொத்த கொள்முதல் விசாரணை" : "Wholesale B2B Enquiry"}
-                  </button>
+                    {isTa ? "வாட்ஸ்அப் நேரடி ஆர்டர் & உதவி" : "WhatsApp Direct Order & Help"}
+                  </a>
                 </li>
                 <li>
                   <button
@@ -513,12 +517,14 @@ export default function Footer({ onOpenEnquiry }: FooterProps) {
                   </button>
                 </li>
                 <li>
-                  <button
-                    onClick={() => onOpenEnquiry()}
-                    style={{ background: "none", border: "none", padding: 0, textAlign: "left", fontSize: "12.5px", color: "#555750", cursor: "pointer" }}
+                  <a
+                    href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20direct%20mill%20consultation."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ fontSize: "12.5px", color: "#555750", textDecoration: "none" }}
                   >
-                    {isTa ? "ஆலை நேரடி விசாரணை" : "Direct Mill Consultation"}
-                  </button>
+                    {isTa ? "ஆலை நேரடி ஆலோசனை" : "Direct Mill Consultation"}
+                  </a>
                 </li>
                 <li>
                   <a href="#products" style={{ fontSize: "12.5px", color: "#555750", textDecoration: "none" }}>
@@ -592,7 +598,7 @@ export default function Footer({ onOpenEnquiry }: FooterProps) {
               </ul>
             </div>
 
-            {/* Column 5: Payments & Trust Badges */}
+            {/* Column 5: WhatsApp Direct Ordering & Trust Badges */}
             <div>
               <h4
                 style={{
@@ -604,34 +610,49 @@ export default function Footer({ onOpenEnquiry }: FooterProps) {
                   marginBottom: "16px",
                 }}
               >
-                {isTa ? "பணம் செலுத்தும் முறைகள்" : "WE ACCEPT"}
+                {isTa ? "நேரடி வாட்ஸ்அப் ஆர்டர்கள்" : "WHATSAPP ORDERING"}
               </h4>
 
-              {/* Payment Method Badges */}
+              {/* Direct WhatsApp Callout */}
               <div
                 style={{
-                  display: "flex",
-                  flexWrap: "wrap",
-                  gap: "6px",
-                  marginBottom: "18px",
+                  backgroundColor: "#FAF7F2",
+                  border: "1px solid #ECE7DD",
+                  borderRadius: "12px",
+                  padding: "14px",
+                  marginBottom: "16px",
                 }}
               >
-                {["UPI", "GPay", "PhonePe", "Paytm", "NEFT / RTGS", "Cash on Delivery"].map((pay) => (
-                  <span
-                    key={pay}
-                    style={{
-                      padding: "4px 9px",
-                      backgroundColor: "#FFFFFF",
-                      border: "1px solid #ECE7DD",
-                      borderRadius: "4px",
-                      fontSize: "11px",
-                      fontWeight: 700,
-                      color: "#141612",
-                    }}
-                  >
-                    {pay}
-                  </span>
-                ))}
+                <p style={{ fontSize: "12px", color: "#555750", margin: "0 0 10px 0", lineHeight: 1.4 }}>
+                  {isTa
+                    ? "அனைத்து தயாரிப்புகளும் வாட்ஸ்அப் மூலம் உடனடியாக ஆர்டர் செய்யலாம்."
+                    : "Order any size or product directly via WhatsApp for swift dispatch."}
+                </p>
+                <a
+                  href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20order%20products."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-cta"
+                  style={{
+                    backgroundColor: "#25D366",
+                    color: "#FFFFFF",
+                    border: "none",
+                    gap: "6px",
+                    fontWeight: 700,
+                    fontSize: "12px",
+                    textDecoration: "none",
+                    padding: "8px 14px",
+                    borderRadius: "8px",
+                    display: "inline-flex",
+                    alignItems: "center",
+                    boxShadow: "0 2px 8px rgba(37, 211, 102, 0.35)",
+                  }}
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                  </svg>
+                  <span>+91 9150766377</span>
+                </a>
               </div>
 
               {/* Quality & Safety Assurance Box */}
