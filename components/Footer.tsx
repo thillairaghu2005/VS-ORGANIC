@@ -27,11 +27,11 @@ export default function Footer({}: FooterProps = {}) {
         }}
       >
         <div className="site-container">
-          {/* Compact 3-Column Footer Grid */}
+          {/* Compact 2-Column Footer Grid */}
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "1.5fr 1fr 1fr",
+              gridTemplateColumns: "1.6fr 1fr",
               gap: "32px",
               marginBottom: "28px",
             }}
@@ -142,46 +142,7 @@ export default function Footer({}: FooterProps = {}) {
               </div>
             </div>
 
-            {/* Column 2: Quick Links */}
-            <div>
-              <h4
-                style={{
-                  fontSize: "11.5px",
-                  fontWeight: 700,
-                  letterSpacing: "0.08em",
-                  textTransform: "uppercase",
-                  color: "#141612",
-                  marginBottom: "10px",
-                }}
-              >
-                {isTa ? "விரைவு இணைப்புகள்" : "QUICK LINKS"}
-              </h4>
-
-              <ul style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-                <li>
-                  <a href="#products" style={{ fontSize: "12.5px", color: "#555750", textDecoration: "none" }}>
-                    {isTa ? "மரச்செக்கு எண்ணெய்கள் & நெய்" : "Chekku Oils, Ghee & Pulses"}
-                  </a>
-                </li>
-                <li>
-                  <a href="#branches" style={{ fontSize: "12.5px", color: "#555750", textDecoration: "none" }}>
-                    {isTa ? "10 கிளைகளின் முகவரிகள்" : "10 Regional Branches"}
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20order%2015kg%20commercial%20tins."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{ fontSize: "12.5px", color: "#9E6F1B", fontWeight: 700, textDecoration: "none" }}
-                  >
-                    {isTa ? "15kg வணிக டின் வாட்ஸ்அப் ஆர்டர் →" : "15kg Bulk Tins on WhatsApp →"}
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-            {/* Column 3: Policies & FSSAI */}
+            {/* Column 2: Policies & FSSAI */}
             <div>
               <h4
                 style={{
