@@ -14,7 +14,6 @@ import {
   RefreshCw,
   FileText,
   HelpCircle,
-  ArrowUp,
   Sparkles,
   Leaf,
   CheckCircle2,
@@ -29,10 +28,6 @@ export default function Footer({ onOpenEnquiry }: FooterProps = {}) {
   const isTa = language === "ta";
 
   const [activePolicy, setActivePolicy] = useState<PolicyType | null>(null);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
 
   return (
     <>
@@ -558,7 +553,7 @@ export default function Footer({ onOpenEnquiry }: FooterProps = {}) {
             </div>
           </div>
 
-          {/* Bottom Bar: Copyright, Tagline & Back to Top */}
+          {/* Bottom Bar: Copyright & Tagline */}
           <div
             style={{
               paddingTop: "24px",
@@ -583,27 +578,6 @@ export default function Footer({ onOpenEnquiry }: FooterProps = {}) {
                 ? "V.S. Organic – தரத்தை நம்புங்கள். நியாயமான விலையைப் பெறுங்கள்."
                 : "V.S. Organic – Quality You Trust. Prices You Deserve."}
             </div>
-
-            <button
-              onClick={scrollToTop}
-              style={{
-                display: "flex",
-                alignItems: "center",
-                gap: "6px",
-                background: "#FFFFFF",
-                border: "1px solid #ECE7DD",
-                borderRadius: "20px",
-                padding: "6px 14px",
-                color: "#141612",
-                fontWeight: 600,
-                fontSize: "11.5px",
-                cursor: "pointer",
-                transition: "all 0.2s",
-              }}
-            >
-              <span>Back to Top</span>
-              <ArrowUp size={13} strokeWidth={2} />
-            </button>
           </div>
         </div>
 
