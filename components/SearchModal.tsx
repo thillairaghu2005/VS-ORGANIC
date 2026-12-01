@@ -411,9 +411,9 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                         rel="noopener noreferrer"
                         className="btn-cta"
                         style={{
-                          backgroundColor: "#25D366",
-                          color: "#FFFFFF",
-                          border: "none",
+                          backgroundColor: "#F2F8F4",
+                          color: "#166534",
+                          border: "1px solid #C2DEC9",
                           fontSize: "12px",
                           fontWeight: 700,
                           padding: "8px 14px",
@@ -422,7 +422,6 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                           display: "inline-flex",
                           alignItems: "center",
                           gap: "6px",
-                          boxShadow: "0 2px 8px rgba(37, 211, 102, 0.3)",
                         }}
                       >
                         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">

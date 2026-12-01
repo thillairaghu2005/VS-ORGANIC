@@ -1182,9 +1182,9 @@ export default function ProductCatalog({ onSelectProductForEnquiry }: ProductCat
                         alignItems: "center",
                         justifyContent: "center",
                         gap: "8px",
-                        backgroundColor: "#25D366",
-                        color: "#FFFFFF",
-                        border: "1px solid #20BA5A",
+                        backgroundColor: "#F2F8F4",
+                        color: "#166534",
+                        border: "1px solid #C2DEC9",
                         borderRadius: "8px",
                         padding: "11px 16px",
                         fontSize: "13px",
@@ -1192,15 +1192,17 @@ export default function ProductCatalog({ onSelectProductForEnquiry }: ProductCat
                         textDecoration: "none",
                         width: "100%",
                         boxSizing: "border-box",
-                        boxShadow: "0 4px 14px rgba(37, 211, 102, 0.25)",
+                        boxShadow: "0 2px 6px rgba(22, 101, 52, 0.06)",
                         transition: "all 0.2s ease",
                       }}
                       onMouseEnter={(e) => {
-                        e.currentTarget.style.backgroundColor = "#20BA5A";
+                        e.currentTarget.style.backgroundColor = "#E3F1E7";
+                        e.currentTarget.style.borderColor = "#9EC9AA";
                         e.currentTarget.style.transform = "translateY(-1px)";
                       }}
                       onMouseLeave={(e) => {
-                        e.currentTarget.style.backgroundColor = "#25D366";
+                        e.currentTarget.style.backgroundColor = "#F2F8F4";
+                        e.currentTarget.style.borderColor = "#C2DEC9";
                         e.currentTarget.style.transform = "translateY(0)";
                       }}
                     >

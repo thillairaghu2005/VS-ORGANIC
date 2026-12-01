@@ -30,24 +30,27 @@ export default function FloatingCTA() {
             display: "inline-flex",
             alignItems: "center",
             gap: "10px",
-            backgroundColor: "#25D366",
-            color: "#FFFFFF",
-            padding: "12px 22px",
+            backgroundColor: "#F4FAF6",
+            color: "#166534",
+            border: "1.5px solid #B7DEC2",
+            padding: "11px 20px",
             borderRadius: "9999px",
-            boxShadow: "0 8px 24px rgba(37, 211, 102, 0.42)",
+            boxShadow: "0 6px 20px rgba(20, 22, 18, 0.1)",
             textDecoration: "none",
             fontWeight: 700,
-            fontSize: "14px",
+            fontSize: "13.5px",
             letterSpacing: "0.01em",
             transition: "all 0.25s ease",
           }}
           onMouseEnter={(e) => {
-            e.currentTarget.style.transform = "scale(1.04) translateY(-2px)";
-            e.currentTarget.style.boxShadow = "0 10px 28px rgba(37, 211, 102, 0.52)";
+            e.currentTarget.style.backgroundColor = "#E6F4EA";
+            e.currentTarget.style.transform = "scale(1.03) translateY(-2px)";
+            e.currentTarget.style.boxShadow = "0 8px 24px rgba(20, 22, 18, 0.14)";
           }}
           onMouseLeave={(e) => {
+            e.currentTarget.style.backgroundColor = "#F4FAF6";
             e.currentTarget.style.transform = "scale(1) translateY(0)";
-            e.currentTarget.style.boxShadow = "0 8px 24px rgba(37, 211, 102, 0.42)";
+            e.currentTarget.style.boxShadow = "0 6px 20px rgba(20, 22, 18, 0.1)";
           }}
         >
           <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
@@ -176,13 +179,14 @@ export default function FloatingCTA() {
           .mobile-bar-whatsapp-inner {
             display: flex;
             align-items: center;
-            justifyContent: center;
+            justify-content: center;
             gap: 8px;
-            background-color: #25D366;
-            color: #FFFFFF;
-            padding: 11px 16px;
+            background-color: #F2F8F4;
+            color: #166534;
+            border: 1px solid #B7DEC2;
+            padding: 10px 16px;
             border-radius: 9999px;
-            box-shadow: 0 3px 12px rgba(37, 211, 102, 0.35);
+            box-shadow: 0 2px 8px rgba(20, 22, 18, 0.06);
             width: 100%;
           }
 

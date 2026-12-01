@@ -96,9 +96,9 @@ export default function DualPromoBanners({ onOpenEnquiry }: DualPromoBannersProp
                   alignItems: "center",
                   gap: "7px",
                   padding: "10px 20px",
-                  backgroundColor: "#25D366",
-                  color: "#FFFFFF",
-                  border: "none",
+                  backgroundColor: "#FFFFFF",
+                  color: "#166534",
+                  border: "1px solid #C2DEC9",
                   borderRadius: "30px",
                   fontSize: "11.5px",
                   fontWeight: 700,
@@ -106,7 +106,6 @@ export default function DualPromoBanners({ onOpenEnquiry }: DualPromoBannersProp
                   textDecoration: "none",
                   cursor: "pointer",
                   transition: "all 0.2s",
-                  boxShadow: "0 3px 10px rgba(37, 211, 102, 0.35)",
                 }}
               >
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">

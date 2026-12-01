@@ -513,9 +513,9 @@ export default function Footer({ onOpenEnquiry }: FooterProps = {}) {
                   rel="noopener noreferrer"
                   className="btn-cta"
                   style={{
-                    backgroundColor: "#25D366",
-                    color: "#FFFFFF",
-                    border: "none",
+                    backgroundColor: "#F2F8F4",
+                    color: "#166534",
+                    border: "1px solid #C2DEC9",
                     gap: "6px",
                     fontWeight: 700,
                     fontSize: "12px",
@@ -524,7 +524,6 @@ export default function Footer({ onOpenEnquiry }: FooterProps = {}) {
                     borderRadius: "8px",
                     display: "inline-flex",
                     alignItems: "center",
-                    boxShadow: "0 2px 8px rgba(37, 211, 102, 0.35)",
                   }}
                 >
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
