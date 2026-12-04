@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { createWhatsAppUrl } from "@/lib/whatsapp";
 
 interface EnquiryModalProps {
   isOpen: boolean;
@@ -45,21 +46,8 @@ export default function EnquiryModal({
   if (!isOpen) return null;
 
   const handleWhatsAppDirect = () => {
-    const text = `*VS ORGANIC - Wholesale Enquiry / மொத்த கொள்முதல்*%0A%0AClient: ${encodeURIComponent(
-      name || "Direct Buyer"
-    )}%0AStore: ${encodeURIComponent(
-      businessName || "Retailer"
-    )}%0APhone: ${encodeURIComponent(
-      phone || "Not specified"
-    )}%0ACity: ${encodeURIComponent(
-      location || "South India"
-    )}%0A%0A*Requested Item / கோரப்பட்ட பொருள்:*%0AProduct: ${encodeURIComponent(
-      product
-    )}%0APackaging: ${encodeURIComponent(pack)}%0AQuantity: ${encodeURIComponent(
-      quantity
-    )} Units%0A%0APlease provide immediate wholesale quote.`;
-
-    window.open(`https://wa.me/919150766377?text=${text}`, "_blank");
+    const text = `VS ORGANIC - Wholesale Enquiry\n\nClient: ${name || "Direct Buyer"}\nStore: ${businessName || "Retailer"}\nPhone: ${phone || "Not specified"}\nCity: ${location || "Not specified"}\n\nRequested product: ${product}\nPackaging: ${pack}\nQuantity: ${quantity} units\n\nPlease share an official wholesale quote. Please press Send in WhatsApp to submit this enquiry.`;
+    window.open(createWhatsAppUrl(text), "_blank", "noopener,noreferrer");
     setSubmitted(true);
   };
 

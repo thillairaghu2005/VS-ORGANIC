@@ -113,7 +113,7 @@ export default function PolicyModal({ isOpen, onClose, policyType }: PolicyModal
             <strong>Zero Third-Party Sharing:</strong> We do not sell, rent, or lease your personal data to marketing brokers or third parties under any circumstances.
           </p>
           <p>
-            <strong>Bank-Grade Encryption:</strong> All checkout sessions and payment communications are encrypted with 256-bit SSL protocols.
+            <strong>WhatsApp enquiries:</strong> This website opens WhatsApp with your enquiry; VS Organic does not process payments or collect card details on this website.
           </p>
         </div>
       ),

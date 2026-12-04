@@ -288,8 +288,8 @@ export const translations: Record<Language, Translations> = {
     modalBusiness: "Store / Business",
     modalPhone: "Mobile Number",
     modalSubmit: "Send via WhatsApp",
-    modalSentTitle: "Request Sent",
-    modalSentDesc: "Your enquiry has been transmitted to our wholesale desk on WhatsApp.",
+    modalSentTitle: "WhatsApp opened",
+    modalSentDesc: "Review the message in WhatsApp, then press Send to submit your enquiry to our wholesale desk.",
     modalClose: "Close",
 
     footerProducts: "Products",

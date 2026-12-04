@@ -3,16 +3,13 @@
 import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { Phone } from "lucide-react";
+import { createGeneralEnquiryUrl } from "@/lib/whatsapp";
 
 export default function FloatingCTA() {
   const { language } = useLanguage();
   const isTa = language === "ta";
 
-  const whatsappMessage = encodeURIComponent(
-    isTa
-      ? "வணக்கம், வி.எஸ் ஆர்கானிக்ஸ் தயாரிப்புகளை வாட்ஸ்அப் மூலம் ஆர்டர் செய்ய விரும்புகிறேன்."
-      : "Hello VS Organic, I would like to place an order via WhatsApp."
-  );
+  const whatsappUrl = createGeneralEnquiryUrl(isTa ? "ta" : "en");
 
   return (
     <>
@@ -22,7 +19,7 @@ export default function FloatingCTA() {
       <div className="desktop-floating-cta">
         {/* WhatsApp Fast Order Trigger */}
         <a
-          href={`https://wa.me/919150766377?text=${whatsappMessage}`}
+          href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
           aria-label="Order on WhatsApp"
@@ -78,7 +75,7 @@ export default function FloatingCTA() {
 
         {/* 2. Direct WhatsApp Order Action */}
         <a
-          href={`https://wa.me/919150766377?text=${whatsappMessage}`}
+          href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
           className="mobile-bar-action mobile-bar-whatsapp"

@@ -24,6 +24,7 @@ function HomeContent() {
         overflowX: "hidden",
       }}
     >
+      <a className="skip-link" href="#main-content">Skip to product catalogue</a>
       {/* Entry Language Prompt Modal (தமிழ் vs English) */}
       <LanguageSelectModal />
 
@@ -34,7 +35,7 @@ function HomeContent() {
       <Hero />
 
       {/* 3. Product Catalog with Direct WhatsApp Ordering for All 15 Products */}
-      <ProductCatalog />
+      <div id="main-content"><ProductCatalog /></div>
 
       {/* 4. Dual Promo Banners */}
       <DualPromoBanners />

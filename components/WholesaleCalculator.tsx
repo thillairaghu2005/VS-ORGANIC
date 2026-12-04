@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { createWhatsAppUrl } from "@/lib/whatsapp";
 import {
   Calculator,
   Phone,
@@ -179,7 +180,7 @@ export default function WholesaleCalculator() {
       ? `*வி.எஸ் ஆர்கானிக் - B2B மொத்த கொள்முதல் விவரம்*\n--------------------------------\n• பொருள்: ${currentProductName}\n• பேக்கிங்: ${currentPackLabel}\n• எண்ணிக்கை: ${quantity} யூனிட்கள்\n• வணிக வகை: ${currentBuyerType}\n• டெலிவரி ஊர்: ${destinationCity}\n${contactNumber ? `• வாடிக்கையாளர் எண்: ${contactNumber}\n` : ""}--------------------------------\n• தோராய மில் விலை: ₹${estimatedSubtotal.toLocaleString("en-IN")} (தள்ளுபடி ${discountPercent}%)\n\nதயவுசெய்து நேரடி மில் ஆலை விலைப்பட்டியல் மற்றும் விநியோக காலத்தை தெரிவிக்கவும்.`
       : `*VS ORGANIC - B2B Wholesale Quotation Enquiry*\n--------------------------------\n• Product: ${currentProductName}\n• Packaging: ${currentPackLabel}\n• Quantity: ${quantity} Units\n• Business Type: ${currentBuyerType}\n• Delivery City: ${destinationCity}\n${contactNumber ? `• Contact: ${contactNumber}\n` : ""}--------------------------------\n• Estimated Quote: ₹${estimatedSubtotal.toLocaleString("en-IN")} (${discountPercent}% Tier Discount Applied)\n\nPlease share official mill quotation, freight schedule, and dispatch timeline.`;
 
-    window.open(`https://wa.me/919150766377?text=${encodeURIComponent(text)}`, "_blank");
+    window.open(createWhatsAppUrl(`${text}\n\nPlease press Send in WhatsApp to submit this enquiry.`), "_blank", "noopener,noreferrer");
   };
 
   return (

@@ -51,3 +51,19 @@ npm run start
 
 - **Primary**: +91 9150766377
 - **Secondary**: +91 9655336376
+
+## Ordering model
+
+This is a catalogue and enquiry site, not an online checkout. Customers choose a product and pack, then use **Order on WhatsApp** to open a pre-filled enquiry. They must press **Send** in WhatsApp before the business receives it.
+
+The destination number lives in [`lib/whatsapp.ts`](./lib/whatsapp.ts) as `BUSINESS_WHATSAPP_NUMBER`. Update that one value when the business number changes; all shared catalogue, navigation, search, and enquiry links use the same utility.
+
+## Deployment
+
+The application is a static-friendly Next.js App Router site and deploys directly to Vercel, Netlify, or another Node-compatible host.
+
+1. Connect the repository and use `npm run build` as the build command.
+2. Set the publish/runtime configuration required by the chosen host for a Next.js application; no application environment variables or secrets are required.
+3. Configure SPA fallback only if deploying behind a static host that does not natively support Next.js routes.
+4. Before going live, change `metadataBase` in `app/layout.tsx` from `https://vsorganic.in` if the production domain differs.
+5. Verify the WhatsApp number in `lib/whatsapp.ts`, product prices, branch details, and legal/policy copy against the business’s current records.

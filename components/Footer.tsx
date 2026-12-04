@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import PolicyModal, { PolicyType } from "./PolicyModal";
 import { Phone, MapPin, Clock } from "lucide-react";
+import { createGeneralEnquiryUrl } from "@/lib/whatsapp";
 
 interface FooterProps {
   onOpenEnquiry?: (defaultProduct?: string) => void;
@@ -106,7 +107,7 @@ export default function Footer({}: FooterProps = {}) {
                 </a>
 
                 <a
-                  href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20order%20products."
+                  href={createGeneralEnquiryUrl(isTa ? "ta" : "en")}
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{

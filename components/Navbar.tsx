@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import SearchModal from "./SearchModal";
+import { createGeneralEnquiryUrl } from "@/lib/whatsapp";
 import {
   Search,
   Menu,
@@ -791,7 +792,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
 
             {/* 5. WHATSAPP ORDER */}
             <a
-              href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20place%20an%20order"
+              href={createGeneralEnquiryUrl(isTa ? "ta" : "en")}
               target="_blank"
               rel="noopener noreferrer"
               className="nav-link"
@@ -910,7 +911,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
 
             {/* WhatsApp Direct Order Action Button */}
             <a
-              href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20order%20products."
+              href={createGeneralEnquiryUrl(isTa ? "ta" : "en")}
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -1074,7 +1075,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
 
             {/* WhatsApp Direct Ordering & Branches */}
             <a
-              href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20order%20products."
+              href={createGeneralEnquiryUrl(isTa ? "ta" : "en")}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
@@ -1120,7 +1121,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
             {/* Quick Actions */}
             <div style={{ paddingTop: "12px", display: "flex", flexDirection: "column", gap: "8px" }}>
               <a
-                href="https://wa.me/919150766377?text=Hello%20VS%20Organic,%20I%20would%20like%20to%20order%20products."
+                href={createGeneralEnquiryUrl(isTa ? "ta" : "en")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-cta"

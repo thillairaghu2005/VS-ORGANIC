@@ -3,6 +3,7 @@
 import React, { useState, useMemo } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { Package } from "lucide-react";
+import { createProductOrderUrl } from "@/lib/whatsapp";
 
 export interface ProductItem {
   id: string;
@@ -906,6 +907,8 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                     <img
                       src={product.image}
                       alt={isTa ? product.nameTa : product.nameEn}
+                      loading="lazy"
+                      decoding="async"
                       style={{
                         width: "100%",
                         height: "100%",
@@ -1080,11 +1083,12 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                   {/* Direct WhatsApp Order CTA Button */}
                   <div style={{ marginTop: "auto" }}>
                     <a
-                      href={`https://wa.me/919150766377?text=${encodeURIComponent(
-                        isTa
-                          ? `வணக்கம் VS Organic, நான் ${product.nameTa} (${currentSize.labelTa}) - ₹${currentSize.price} ஆர்டர் செய்ய விரும்புகிறேன். டெலிவரி விவரங்களை உறுதிப்படுத்தவும்.`
-                          : `Hello VS Organic, I would like to order: ${product.nameEn} (${currentSize.label}) - ₹${currentSize.price}. Please confirm availability and delivery details.`
-                      )}`}
+                      href={createProductOrderUrl({
+                        productName: isTa ? product.nameTa : product.nameEn,
+                        variant: isTa ? currentSize.labelTa : currentSize.label,
+                        displayedPrice: currentSize.price,
+                        language: isTa ? "ta" : "en",
+                      })}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn-cta"

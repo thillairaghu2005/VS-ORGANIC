@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { createWhatsAppUrl } from "@/lib/whatsapp";
 import { Mail, ArrowRight, CheckCircle2, FileSpreadsheet, ShieldCheck } from "lucide-react";
 
 export default function NewsletterWholesaleBar() {
@@ -17,7 +18,7 @@ export default function NewsletterWholesaleBar() {
     const message = isTa
       ? `*வி.எஸ் ஆர்கானிக் - வாராந்திர மொத்த விலைப்பட்டியல் கோரிக்கை*\nவாடிக்கையாளர் தொடர்பு: ${contactInput}\nதயவுசெய்து உங்கள் 15kg டின் மற்றும் சில்லறை பாட்டில் மொத்த விலை பட்டியலை பகிரவும்.`
       : `*VS ORGANIC - WHOLESALE RATE SHEET REQUEST*\nContact: ${contactInput}\nPlease share your weekly commercial 15kg tin and bottled rate sheet.`;
-    window.open(`https://wa.me/919150766377?text=${encodeURIComponent(message)}`, "_blank");
+    window.open(createWhatsAppUrl(`${message}\n\nPlease press Send in WhatsApp to submit this enquiry.`), "_blank", "noopener,noreferrer");
   };
 
   return (

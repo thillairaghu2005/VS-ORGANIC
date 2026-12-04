@@ -2,6 +2,7 @@
 
 import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { createWhatsAppUrl } from "@/lib/whatsapp";
 
 interface DualPromoBannersProps {
   onOpenEnquiry?: (defaultProduct?: string) => void;
@@ -84,11 +85,11 @@ export default function DualPromoBanners({ onOpenEnquiry }: DualPromoBannersProp
               </p>
 
               <a
-                href={`https://wa.me/919150766377?text=${encodeURIComponent(
+                href={createWhatsAppUrl(
                   language === "ta"
-                    ? "வணக்கம், 15 கிலோ வணிக டின் மற்றும் மொத்த விநியோக விலை விவரங்கள் பெற விரும்புகிறேன்."
-                    : "Hello VS Organic, I would like to enquire about 15kg commercial tins and bulk rates."
-                )}`}
+                    ? "வணக்கம், 15 கிலோ வணிக டின் மற்றும் மொத்த விநியோக விலை விவரங்கள் பெற விரும்புகிறேன். இந்தக் கோரிக்கையை அனுப்ப WhatsApp-இல் Send-ஐ அழுத்தவும்."
+                    : "Hello VS Organic, I would like to enquire about 15kg commercial tins and bulk rates. Please press Send in WhatsApp to submit this enquiry."
+                )}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

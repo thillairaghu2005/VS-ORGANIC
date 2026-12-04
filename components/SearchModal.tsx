@@ -3,6 +3,7 @@
 import React, { useState, useMemo, useEffect, useRef } from "react";
 import { PRODUCTS_DATA, ProductItem } from "@/components/ProductCatalog";
 import { useLanguage } from "@/context/LanguageContext";
+import { createProductOrderUrl } from "@/lib/whatsapp";
 import {
   Search,
   X,
@@ -402,9 +403,12 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                     {/* Quick WhatsApp Order CTA */}
                     <div style={{ flexShrink: 0 }}>
                       <a
-                        href={`https://wa.me/919150766377?text=${encodeURIComponent(
-                          `Hello VS Organic, I would like to order ${item.nameEn} (${defaultSize.label}) at ₹${defaultSize.price}.`
-                        )}`}
+                        href={createProductOrderUrl({
+                          productName: isTa ? item.nameTa : item.nameEn,
+                          variant: isTa ? defaultSize.labelTa : defaultSize.label,
+                          displayedPrice: defaultSize.price,
+                          language: isTa ? "ta" : "en",
+                        })}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn-cta"

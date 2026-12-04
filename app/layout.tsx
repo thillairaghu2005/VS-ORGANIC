@@ -2,7 +2,8 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "VS ORGANIC | Pure & Natural Traditional Chekku Oils",
+  metadataBase: new URL("https://vsorganic.in"),
+  title: { default: "VS ORGANIC | Traditional Chekku Oils", template: "%s | VS ORGANIC" },
   description:
     "VS Organic chekku oil - Founded in 2018. Quality cold-pressed groundnut oil, sesame oil, coconut oil, pure cow ghee, and organic jaggery. Serving households, retailers, and wholesale across 10 branches in Bengaluru & South India.",
   keywords: [
@@ -17,6 +18,17 @@ export const metadata: Metadata = {
     "Wholesale Chekku Oil",
     "Wood Pressed Oil",
   ],
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: "/",
+    siteName: "VS Organic",
+    title: "VS ORGANIC | Traditional Chekku Oils",
+    description: "Traditional wood-pressed oils and organic kitchen essentials.",
+  },
+  twitter: { card: "summary", title: "VS ORGANIC | Traditional Chekku Oils" },
+  manifest: "/manifest.webmanifest",
   formatDetection: {
     telephone: true,
     date: false,
