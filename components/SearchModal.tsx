@@ -42,35 +42,33 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
   // Suggested keywords / Popular searches
   const POPULAR_SEARCHES = [
+    { labelEn: "Palm Jaggery (Karuppatti)", labelTa: "கருப்பட்டி", query: "karuppatti" },
+    { labelEn: "Country Sugar", labelTa: "நாட்டு சர்க்கரை", query: "country sugar" },
     { labelEn: "Groundnut Oil", labelTa: "கடலை எண்ணெய்", query: "groundnut" },
-    { labelEn: "Chekku Sesame Oil", labelTa: "நல்லெண்ணெய்", query: "sesame" },
-    { labelEn: "Pure Cow Ghee", labelTa: "பசு நெய்", query: "ghee" },
+    { labelEn: "Sesame Oil", labelTa: "நல்லெண்ணெய்", query: "sesame" },
     { labelEn: "Coconut Oil", labelTa: "தேங்காய் எண்ணெய்", query: "coconut" },
-    { labelEn: "Castor & Mustard Oil", labelTa: "விளக்கெண்ணெய் & கடுகு", query: "oil" },
-    { labelEn: "Palm Jaggery / Karupatti", labelTa: "பனை கருப்பட்டி", query: "jaggery" },
-    { labelEn: "Thuvaram & Kadalai Paruppu", labelTa: "துவரம் & கடலை பருப்பு", query: "paruppu" },
-    { labelEn: "15kg Commercial Tin", labelTa: "15 கிலோ டின்", query: "tin" },
+    { labelEn: "Lamp & Mahua Oil", labelTa: "விளக்கு & இலுப்பை எண்ணெய்", query: "oil" },
+    { labelEn: "Toor & Chana Dal", labelTa: "துவரம் & கடலைப் பருப்பு", query: "dal" },
+    { labelEn: "Moong & Urad Dal", labelTa: "பாசி & உளுந்தம் பருப்பு", query: "paruppu" },
   ];
 
   // Autocomplete matching dictionary
   const AUTOCOMPLETE_ITEMS = [
-    "Wood Pressed Groundnut Oil",
-    "Traditional Chekku Sesame Oil",
-    "Pure Chekku Coconut Oil",
-    "Pure Cold Pressed Castor Oil",
-    "Wood Pressed Mustard Oil",
-    "Pure Cold Pressed Neem Oil",
-    "Pancha Deepam Pooja Oil",
-    "Pure Desi Cow Ghee (Danedar)",
-    "Organic Jaggery Powder (Nattu Sakkarai)",
-    "Traditional Palm Jaggery (Karupatti)",
-    "Traditional Cane Jaggery (Achu Vellam)",
-    "Organic Kadalai Paruppu (Chana Dal)",
-    "Unpolished Thuvaram Paruppu (Toor Dal)",
-    "Native Ulutham Paruppu (Urad Dal)",
-    "Farm Fresh Paasi Paruppu (Moong Dal)",
-    "15kg Commercial Tin Wholesale",
-    "5 Litre Jerrycan Chekku Oil",
+    "Palm Jaggery (Karuppatti) - கருப்பட்டி",
+    "Jaggery - வெல்லம்",
+    "Palm Jaggery Powder - பனங்கருப்பட்டி தூள்",
+    "Country Sugar - நாட்டு சர்க்கரை",
+    "Groundnut Oil - கடலை எண்ணெய்",
+    "Sesame Oil (Gingelly Oil) - நல்லெண்ணெய்",
+    "Coconut Oil - தேங்காய் எண்ணெய்",
+    "Lamp Oil - விளக்கு எண்ணெய்",
+    "Mustard Oil - கடுகு எண்ணெய்",
+    "Neem Oil - வேப்ப எண்ணெய்",
+    "Mahua Oil (Iluppai Oil) - இலுப்பை எண்ணெய்",
+    "Toor Dal (Pigeon Peas) - துவரம் பருப்பு",
+    "Chana Dal (Bengal Gram) - கடலைப் பருப்பு",
+    "Moong Dal (Green Gram) - பாசிப் பருப்பு",
+    "Urad Dal (Black Gram) - உளுந்தம் பருப்பு",
   ];
 
   // Find autocomplete suggestions based on current query
@@ -327,7 +325,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
           ) : (
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {filteredProducts.map((item) => {
-                const defaultSize = item.sizes[1] || item.sizes[0];
+                const defaultSize = item.sizes[0];
                 return (
                   <div
                     key={item.id}
@@ -397,7 +395,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                       </h4>
 
                       <p style={{ fontSize: "11.5px", color: "#84877E", margin: "2px 0 0 0" }}>
-                        From ₹{defaultSize.price} ({defaultSize.label}, {defaultSize.packaging})
+                        ₹{defaultSize.price} / {isTa ? defaultSize.labelTa : defaultSize.label}
                       </p>
                     </div>
 
