@@ -3,7 +3,7 @@
 import React, { useState, useMemo } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useCart } from "@/context/CartContext";
-import { Package, SlidersHorizontal, LayoutGrid, ShoppingBag, Plus, Minus } from "lucide-react";
+import { Package, LayoutGrid, ShoppingBag, Plus, Minus } from "lucide-react";
 import { createProductOrderUrl } from "@/lib/whatsapp";
 
 export interface ProductItem {
@@ -661,28 +661,12 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
   const { items: cartItems, addToCart, updateQuantity, openCart } = useCart();
   const isTa = language === "ta";
 
-  // Category & Sub-item Filter States
+  // Category Filter State
   const [selectedCategory, setSelectedCategory] = useState<"all" | "oil" | "essential" | "pulse">("all");
-  const [selectedSubFilter, setSelectedSubFilter] = useState<string>("all");
 
   const handleCategoryChange = (cat: "all" | "oil" | "essential" | "pulse") => {
     setSelectedCategory(cat);
-    setSelectedSubFilter("all");
   };
-
-  // Sub-filter options (Filter by Oil, Jaggery, Dal, etc.)
-  const subFilterOptions = useMemo(() => {
-    const pool =
-      selectedCategory === "all"
-        ? PRODUCTS_DATA.filter((p) => p.category === "oil")
-        : PRODUCTS_DATA.filter((p) => p.category === selectedCategory);
-
-    return pool.map((p) => ({
-      id: p.id,
-      labelEn: p.nameEn.replace(/\s*\([^)]*\)/g, ""),
-      labelTa: p.nameTa,
-    }));
-  }, [selectedCategory]);
 
   // Active packaging size selection index per product (default to 1kg, index 0)
   const [selectedSizes, setSelectedSizes] = useState<Record<string, number>>({});
@@ -693,12 +677,9 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
       if (selectedCategory !== "all" && product.category !== selectedCategory) {
         return false;
       }
-      if (selectedSubFilter !== "all" && product.id !== selectedSubFilter) {
-        return false;
-      }
       return true;
     });
-  }, [selectedCategory, selectedSubFilter]);
+  }, [selectedCategory]);
 
   const getProductActiveIdx = (product: ProductItem): number => {
     if (selectedSizes[product.id] !== undefined) {
@@ -774,7 +755,7 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))",
             gap: "14px",
-            marginBottom: "24px",
+            marginBottom: "28px",
           }}
         >
           {[
@@ -923,89 +904,6 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
               </button>
             );
           })}
-        </div>
-
-        {/* Filter by Oil / Product Type Bar */}
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: "10px",
-            marginBottom: "28px",
-            padding: "12px 16px",
-            backgroundColor: "#FAF8F5",
-            borderRadius: "12px",
-            border: "1px solid #ECE7DD",
-            flexWrap: "wrap",
-          }}
-        >
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: "6px",
-              fontSize: "12px",
-              fontWeight: 700,
-              textTransform: "uppercase",
-              letterSpacing: "0.04em",
-              color: "#5C584F",
-              flexShrink: 0,
-              marginRight: "4px",
-            }}
-          >
-            <SlidersHorizontal size={14} strokeWidth={2} color="#9E6F1B" />
-            <span>
-              {isTa
-                ? selectedCategory === "essential"
-                  ? "வெல்லம் & சர்க்கரை:"
-                  : selectedCategory === "pulse"
-                  ? "பருப்பு வகை:"
-                  : "எண்ணெய் வகை:"
-                : selectedCategory === "essential"
-                ? "Filter by Sweetener:"
-                : selectedCategory === "pulse"
-                ? "Filter by Dal:"
-                : "Filter by Oil:"}
-            </span>
-          </div>
-
-          <div
-            className="mobile-scroll-row"
-            style={{
-              display: "flex",
-              gap: "8px",
-              overflowX: "auto",
-              paddingBottom: "2px",
-              flex: 1,
-              minWidth: 0,
-            }}
-          >
-            <button
-              type="button"
-              onClick={() => setSelectedSubFilter("all")}
-              className={`btn-cta ${selectedSubFilter === "all" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
-              style={{ flexShrink: 0 }}
-            >
-              {isTa ? "அனைத்தும்" : "All"}
-            </button>
-
-            {subFilterOptions.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => {
-                  if (selectedCategory === "all") {
-                    setSelectedCategory("oil");
-                  }
-                  setSelectedSubFilter(item.id);
-                }}
-                className={`btn-cta ${selectedSubFilter === item.id ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
-                style={{ flexShrink: 0 }}
-              >
-                {isTa ? item.labelTa : item.labelEn}
-              </button>
-            ))}
-          </div>
         </div>
 
         {/* Product Cards Grid */}
