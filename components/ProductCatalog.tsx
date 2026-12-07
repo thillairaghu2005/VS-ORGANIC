@@ -2,7 +2,7 @@
 
 import React, { useState, useMemo } from "react";
 import { useLanguage } from "@/context/LanguageContext";
-import { Package } from "lucide-react";
+import { Package, SlidersHorizontal, LayoutGrid } from "lucide-react";
 import { createProductOrderUrl } from "@/lib/whatsapp";
 
 export interface ProductItem {
@@ -659,8 +659,28 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
   const { language } = useLanguage();
   const isTa = language === "ta";
 
-  // Filter States (Category only)
+  // Category & Sub-item Filter States
   const [selectedCategory, setSelectedCategory] = useState<"all" | "oil" | "essential" | "pulse">("all");
+  const [selectedSubFilter, setSelectedSubFilter] = useState<string>("all");
+
+  const handleCategoryChange = (cat: "all" | "oil" | "essential" | "pulse") => {
+    setSelectedCategory(cat);
+    setSelectedSubFilter("all");
+  };
+
+  // Sub-filter options (Filter by Oil, Jaggery, Dal, etc.)
+  const subFilterOptions = useMemo(() => {
+    const pool =
+      selectedCategory === "all"
+        ? PRODUCTS_DATA.filter((p) => p.category === "oil")
+        : PRODUCTS_DATA.filter((p) => p.category === selectedCategory);
+
+    return pool.map((p) => ({
+      id: p.id,
+      labelEn: p.nameEn.replace(/\s*\([^)]*\)/g, ""),
+      labelTa: p.nameTa,
+    }));
+  }, [selectedCategory]);
 
   // Active packaging size selection index per product (default to 1kg, index 0)
   const [selectedSizes, setSelectedSizes] = useState<Record<string, number>>({});
@@ -671,9 +691,12 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
       if (selectedCategory !== "all" && product.category !== selectedCategory) {
         return false;
       }
+      if (selectedSubFilter !== "all" && product.id !== selectedSubFilter) {
+        return false;
+      }
       return true;
     });
-  }, [selectedCategory]);
+  }, [selectedCategory, selectedSubFilter]);
 
   const getProductActiveIdx = (product: ProductItem): number => {
     if (selectedSizes[product.id] !== undefined) {
@@ -703,9 +726,9 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
             display: "flex",
             alignItems: "flex-end",
             justifyContent: "space-between",
-            marginBottom: "32px",
+            marginBottom: "24px",
             flexWrap: "wrap",
-            gap: "18px",
+            gap: "12px",
           }}
         >
           <div>
@@ -713,7 +736,7 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
               className="eyebrow-text"
               style={{ display: "block", marginBottom: "6px" }}
             >
-              {isTa ? "பொருட்களின் விலைப்பட்டியல் • ஆர்கானிக் தயாரிப்புகள்" : "PRODUCT PRICE LIST • TRADITIONAL ESSENTIALS"}
+              {isTa ? "வகை வாரியாக வாங்கவும் • ஆர்கானிக் தயாரிப்புகள்" : "SHOP BY CATEGORY • TRADITIONAL ESSENTIALS"}
             </span>
 
             <h2
@@ -726,52 +749,260 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                 margin: 0,
               }}
             >
-              {isTa ? "எங்கள் தயாரிப்புகள் & விலைகள்" : "EXPLORE OUR COLLECTION"}
+              {isTa ? "வகை வாரியாக வாங்கவும்" : "SHOP BY CATEGORY"}
             </h2>
           </div>
 
-          {/* Category Filter Pills (All, Oils, Jaggery & Sugar, Pulses) */}
+          <div
+            style={{
+              fontSize: "13px",
+              fontWeight: 600,
+              color: "#6B675E",
+            }}
+          >
+            {isTa
+              ? `${filteredProducts.length} தயாரிப்புகள் காட்டப்படுகின்றன`
+              : `Showing ${filteredProducts.length} of ${PRODUCTS_DATA.length} products`}
+          </div>
+        </div>
+
+        {/* Shop by Category Cards */}
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))",
+            gap: "14px",
+            marginBottom: "24px",
+          }}
+        >
+          {[
+            {
+              key: "all" as const,
+              titleEn: "All Products",
+              titleTa: "அனைத்து தயாரிப்புகள்",
+              count: "15 Items",
+              countTa: "15 பொருட்கள்",
+              subEn: "Complete Organic Range",
+              subTa: "முழு ஆர்கானிக் தொகுப்பு",
+              image: null,
+              accent: "#141612",
+              bg: "#FAF8F5",
+            },
+            {
+              key: "oil" as const,
+              titleEn: "Chekku Oils",
+              titleTa: "மரச்செக்கு எண்ணெய்கள்",
+              count: "7 Oils",
+              countTa: "7 எண்ணெய்கள்",
+              subEn: "Groundnut, Sesame, Coconut & more",
+              subTa: "கடலை, நல்லெண்ணெய், தேங்காய்",
+              image: "/images/products/groundnut-oil.jpg",
+              accent: "#2E6F40",
+              bg: "#F3F8F4",
+            },
+            {
+              key: "essential" as const,
+              titleEn: "Jaggery & Sugar",
+              titleTa: "வெல்லம் & சர்க்கரை",
+              count: "4 Items",
+              countTa: "4 பொருட்கள்",
+              subEn: "Karuppatti, Vellam, Country Sugar",
+              subTa: "கருப்பட்டி, வெல்லம், நாட்டு சர்க்கரை",
+              image: "/images/products/palm-jaggery-powder.jpg",
+              accent: "#9E6F1B",
+              bg: "#FBF7EE",
+            },
+            {
+              key: "pulse" as const,
+              titleEn: "Pulses & Dals",
+              titleTa: "பருப்பு வகைகள்",
+              count: "4 Dals",
+              countTa: "4 பருப்புகள்",
+              subEn: "Toor, Chana, Moong & Urad Dal",
+              subTa: "துவரம், கடலை, பாசி, உளுந்து",
+              image: "/images/products/thuvaram-paruppu.jpg",
+              accent: "#8C3B2B",
+              bg: "#FCF4F2",
+            },
+          ].map((cat) => {
+            const isActive = selectedCategory === cat.key;
+            return (
+              <button
+                key={cat.key}
+                type="button"
+                onClick={() => handleCategoryChange(cat.key)}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "14px",
+                  padding: "12px 14px",
+                  borderRadius: "14px",
+                  border: isActive ? `2px solid ${cat.accent}` : "1px solid #E8E3D9",
+                  backgroundColor: isActive ? cat.bg : "#FFFFFF",
+                  cursor: "pointer",
+                  textAlign: "left",
+                  transition: "all 0.18s ease",
+                  boxShadow: isActive ? "0 6px 18px rgba(20,22,18,0.08)" : "0 2px 6px rgba(20,22,18,0.03)",
+                }}
+              >
+                <div
+                  style={{
+                    width: "54px",
+                    height: "54px",
+                    borderRadius: "10px",
+                    overflow: "hidden",
+                    flexShrink: 0,
+                    backgroundColor: isActive ? "#FFFFFF" : cat.bg,
+                    border: "1px solid #ECE7DD",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                  }}
+                >
+                  {cat.image ? (
+                    <img
+                      src={cat.image}
+                      alt={isTa ? cat.titleTa : cat.titleEn}
+                      style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                    />
+                  ) : (
+                    <LayoutGrid size={24} strokeWidth={1.8} color={cat.accent} />
+                  )}
+                </div>
+
+                <div style={{ minWidth: 0, flex: 1 }}>
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      gap: "6px",
+                      marginBottom: "2px",
+                    }}
+                  >
+                    <span
+                      style={{
+                        fontSize: "14px",
+                        fontWeight: 700,
+                        color: "#141612",
+                        whiteSpace: "nowrap",
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                      }}
+                    >
+                      {isTa ? cat.titleTa : cat.titleEn}
+                    </span>
+                    <span
+                      style={{
+                        fontSize: "11px",
+                        fontWeight: 700,
+                        color: isActive ? "#FFFFFF" : cat.accent,
+                        backgroundColor: isActive ? cat.accent : cat.bg,
+                        padding: "2px 8px",
+                        borderRadius: "999px",
+                        flexShrink: 0,
+                      }}
+                    >
+                      {isTa ? cat.countTa : cat.count}
+                    </span>
+                  </div>
+                  <div
+                    style={{
+                      fontSize: "12px",
+                      color: "#6B675E",
+                      whiteSpace: "nowrap",
+                      overflow: "hidden",
+                      textOverflow: "ellipsis",
+                    }}
+                  >
+                    {isTa ? cat.subTa : cat.subEn}
+                  </div>
+                </div>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Filter by Oil / Product Type Bar */}
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "10px",
+            marginBottom: "28px",
+            padding: "12px 16px",
+            backgroundColor: "#FAF8F5",
+            borderRadius: "12px",
+            border: "1px solid #ECE7DD",
+            flexWrap: "wrap",
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: "6px",
+              fontSize: "12px",
+              fontWeight: 700,
+              textTransform: "uppercase",
+              letterSpacing: "0.04em",
+              color: "#5C584F",
+              flexShrink: 0,
+              marginRight: "4px",
+            }}
+          >
+            <SlidersHorizontal size={14} strokeWidth={2} color="#9E6F1B" />
+            <span>
+              {isTa
+                ? selectedCategory === "essential"
+                  ? "வெல்லம் & சர்க்கரை:"
+                  : selectedCategory === "pulse"
+                  ? "பருப்பு வகை:"
+                  : "எண்ணெய் வகை:"
+                : selectedCategory === "essential"
+                ? "Filter by Sweetener:"
+                : selectedCategory === "pulse"
+                ? "Filter by Dal:"
+                : "Filter by Oil:"}
+            </span>
+          </div>
+
           <div
             className="mobile-scroll-row"
             style={{
               display: "flex",
               gap: "8px",
               overflowX: "auto",
-              paddingBottom: "4px",
-              maxWidth: "100%",
+              paddingBottom: "2px",
+              flex: 1,
+              minWidth: 0,
             }}
           >
             <button
-              onClick={() => setSelectedCategory("all")}
-              className={`btn-cta ${selectedCategory === "all" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
+              type="button"
+              onClick={() => setSelectedSubFilter("all")}
+              className={`btn-cta ${selectedSubFilter === "all" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
               style={{ flexShrink: 0 }}
             >
-              {isTa ? "அனைத்தும் (15)" : "VIEW ALL (15)"}
+              {isTa ? "அனைத்தும்" : "All"}
             </button>
 
-            <button
-              onClick={() => setSelectedCategory("oil")}
-              className={`btn-cta ${selectedCategory === "oil" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
-              style={{ flexShrink: 0 }}
-            >
-              {isTa ? "மரச்செக்கு எண்ணெய்கள் (7)" : "CHEKKU OILS (7)"}
-            </button>
-
-            <button
-              onClick={() => setSelectedCategory("essential")}
-              className={`btn-cta ${selectedCategory === "essential" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
-              style={{ flexShrink: 0 }}
-            >
-              {isTa ? "வெல்லம் & சர்க்கரை (4)" : "JAGGERY & SUGAR (4)"}
-            </button>
-
-            <button
-              onClick={() => setSelectedCategory("pulse")}
-              className={`btn-cta ${selectedCategory === "pulse" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
-              style={{ flexShrink: 0 }}
-            >
-              {isTa ? "பருப்பு வகைகள் (4)" : "PULSES & DALS (4)"}
-            </button>
+            {subFilterOptions.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => {
+                  if (selectedCategory === "all") {
+                    setSelectedCategory("oil");
+                  }
+                  setSelectedSubFilter(item.id);
+                }}
+                className={`btn-cta ${selectedSubFilter === item.id ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
+                style={{ flexShrink: 0 }}
+              >
+                {isTa ? item.labelTa : item.labelEn}
+              </button>
+            ))}
           </div>
         </div>
 
@@ -791,7 +1022,7 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
               {isTa ? "தயாரிப்புகள் கிடைக்கவில்லை" : "No Products Found"}
             </h3>
             <button
-              onClick={() => setSelectedCategory("all")}
+              onClick={() => handleCategoryChange("all")}
               className="btn-cta btn-cta-primary btn-cta-sm"
             >
               {isTa ? "அனைத்து பொருட்களையும் காண்க" : "View All Products"}
