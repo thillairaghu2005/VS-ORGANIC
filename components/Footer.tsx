@@ -44,35 +44,49 @@ export default function Footer({}: FooterProps = {}) {
                 href="#"
                 style={{
                   display: "inline-flex",
-                  flexDirection: "column",
+                  alignItems: "center",
+                  gap: "10px",
                   textDecoration: "none",
                   marginBottom: "10px",
                 }}
               >
-                <span
-                  className="font-serif"
+                <img
+                  src="/images/products/Logo.PNG"
+                  alt="VS Organic Logo"
                   style={{
-                    fontSize: "21px",
-                    fontWeight: 700,
-                    letterSpacing: "0.04em",
-                    color: "#141612",
-                    lineHeight: 1.1,
+                    width: "42px",
+                    height: "42px",
+                    objectFit: "contain",
+                    borderRadius: "50%",
+                    flexShrink: 0,
                   }}
-                >
-                  VS ORGANIC
-                </span>
-                <span
-                  style={{
-                    fontSize: "9px",
-                    letterSpacing: "0.16em",
-                    color: "#9E6F1B",
-                    textTransform: "uppercase",
-                    fontWeight: 700,
-                    marginTop: "2px",
-                  }}
-                >
-                  {isTa ? "மரச்செக்கு எண்ணெய் • 2018 முதல்" : "CHEKKU OILS • EST. 2018"}
-                </span>
+                />
+                <div style={{ display: "flex", flexDirection: "column" }}>
+                  <span
+                    className="font-serif"
+                    style={{
+                      fontSize: "21px",
+                      fontWeight: 700,
+                      letterSpacing: "0.04em",
+                      color: "#141612",
+                      lineHeight: 1.1,
+                    }}
+                  >
+                    VS ORGANIC
+                  </span>
+                  <span
+                    style={{
+                      fontSize: "9px",
+                      letterSpacing: "0.16em",
+                      color: "#9E6F1B",
+                      textTransform: "uppercase",
+                      fontWeight: 700,
+                      marginTop: "2px",
+                    }}
+                  >
+                    {isTa ? "மரச்செக்கு எண்ணெய் • 2018 முதல்" : "CHEKKU OILS • EST. 2018"}
+                  </span>
+                </div>
               </a>
 
               <p
@@ -192,6 +206,49 @@ export default function Footer({}: FooterProps = {}) {
                   </button>
                 </li>
               </ul>
+
+              {/* Certification Badges */}
+              <div
+                style={{
+                  display: "flex",
+                  flexWrap: "wrap",
+                  gap: "8px",
+                  marginTop: "12px",
+                }}
+              >
+                <span
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "5px",
+                    padding: "4px 10px",
+                    borderRadius: "999px",
+                    backgroundColor: "#EEF7F1",
+                    border: "1px solid #C2DEC9",
+                    color: "#166534",
+                    fontSize: "11px",
+                    fontWeight: 700,
+                  }}
+                >
+                  ✓ {isTa ? "MSME சான்றிதழ்" : "MSME Certified"}
+                </span>
+                <span
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "5px",
+                    padding: "4px 10px",
+                    borderRadius: "999px",
+                    backgroundColor: "#FBF7EE",
+                    border: "1px solid #E5D4B3",
+                    color: "#9E6F1B",
+                    fontSize: "11px",
+                    fontWeight: 700,
+                  }}
+                >
+                  ✓ {isTa ? "ஊட்டச்சத்து சான்றிதழ்" : "Nutrition Certified"}
+                </span>
+              </div>
             </div>
           </div>
 

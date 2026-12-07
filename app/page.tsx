@@ -7,6 +7,7 @@ import CartDrawer from "@/components/CartDrawer";
 import LanguageSelectModal from "@/components/LanguageSelectModal";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import SignatureProducts from "@/components/SignatureProducts";
 import ProductCatalog from "@/components/ProductCatalog";
 import DualPromoBanners from "@/components/DualPromoBanners";
 import BranchesSection from "@/components/BranchesSection";
@@ -35,6 +36,9 @@ function HomeContent() {
 
       {/* 2. Hero Section: Full-View Automatic Moving Slide of All 15 Products */}
       <Hero />
+
+      {/* 2.5 Signature Products Showcase */}
+      <SignatureProducts />
 
       {/* 3. Product Catalog with Direct WhatsApp Ordering for All 15 Products */}
       <div id="main-content"><ProductCatalog /></div>

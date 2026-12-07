@@ -187,38 +187,52 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
             href="#"
             style={{
               display: "flex",
-              flexDirection: "column",
+              alignItems: "center",
+              gap: "10px",
               textDecoration: "none",
               flexShrink: 0,
             }}
           >
-            <span
-              className="font-serif"
+            <img
+              src="/images/products/Logo.PNG"
+              alt="VS Organic Logo"
               style={{
-                fontSize: "clamp(20px, 3.5vw, 24px)",
-                letterSpacing: "0.04em",
-                color: "#141612",
-                fontWeight: 700,
-                lineHeight: 1.05,
-                whiteSpace: "nowrap",
+                width: "40px",
+                height: "40px",
+                objectFit: "contain",
+                borderRadius: "50%",
+                flexShrink: 0,
               }}
-            >
-              VS ORGANIC
-            </span>
-            <span
-              className="font-inter"
-              style={{
-                fontSize: "8.5px",
-                letterSpacing: "0.18em",
-                color: "#9E6F1B",
-                textTransform: "uppercase",
-                fontWeight: 700,
-                marginTop: "2px",
-                whiteSpace: "nowrap",
-              }}
-            >
-              CHEKKU OILS • EST. 2018
-            </span>
+            />
+            <div style={{ display: "flex", flexDirection: "column" }}>
+              <span
+                className="font-serif"
+                style={{
+                  fontSize: "clamp(18px, 3.2vw, 23px)",
+                  letterSpacing: "0.04em",
+                  color: "#141612",
+                  fontWeight: 700,
+                  lineHeight: 1.05,
+                  whiteSpace: "nowrap",
+                }}
+              >
+                VS ORGANIC
+              </span>
+              <span
+                className="font-inter"
+                style={{
+                  fontSize: "8.5px",
+                  letterSpacing: "0.18em",
+                  color: "#9E6F1B",
+                  textTransform: "uppercase",
+                  fontWeight: 700,
+                  marginTop: "2px",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                CHEKKU OILS • EST. 2018
+              </span>
+            </div>
           </a>
 
           {/* Desktop Navigation Links */}
