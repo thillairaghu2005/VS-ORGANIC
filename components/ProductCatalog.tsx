@@ -1327,12 +1327,17 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                               display: "flex",
                               alignItems: "center",
                               justifyContent: "space-between",
-                              backgroundColor: "#141612",
+                              background:
+                                "linear-gradient(135deg, #1E5631 0%, #166534 55%, #124E27 100%)",
                               color: "#FFFFFF",
-                              borderRadius: "8px",
-                              padding: "4px 6px",
-                              height: "42px",
+                              borderRadius: "10px",
+                              border: "1px solid #14532D",
+                              padding: "4px 5px",
+                              height: "44px",
                               boxSizing: "border-box",
+                              boxShadow:
+                                "0 4px 12px rgba(22, 101, 52, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.22)",
+                              transition: "all 0.2s ease",
                             }}
                           >
                             <button
@@ -1342,19 +1347,27 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                               }
                               aria-label={isTa ? "குறைக்க" : "Decrease quantity"}
                               style={{
-                                width: "32px",
-                                height: "32px",
-                                borderRadius: "6px",
-                                border: "none",
-                                backgroundColor: "rgba(255,255,255,0.12)",
+                                width: "34px",
+                                height: "34px",
+                                borderRadius: "7px",
+                                border: "1px solid rgba(255, 255, 255, 0.22)",
+                                backgroundColor: "rgba(255, 255, 255, 0.14)",
                                 color: "#FFFFFF",
                                 display: "flex",
                                 alignItems: "center",
                                 justifyContent: "center",
                                 cursor: "pointer",
+                                boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18)",
+                                transition: "background-color 0.15s ease",
+                              }}
+                              onMouseEnter={(e) => {
+                                e.currentTarget.style.backgroundColor = "rgba(255, 255, 255, 0.26)";
+                              }}
+                              onMouseLeave={(e) => {
+                                e.currentTarget.style.backgroundColor = "rgba(255, 255, 255, 0.14)";
                               }}
                             >
-                              <Minus size={14} />
+                              <Minus size={14} strokeWidth={2.4} />
                             </button>
 
                             <button
@@ -1367,14 +1380,16 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                                 color: "#FFFFFF",
                                 fontSize: "12.5px",
                                 fontWeight: 700,
+                                letterSpacing: "0.02em",
                                 cursor: "pointer",
                                 display: "flex",
                                 alignItems: "center",
                                 justifyContent: "center",
                                 gap: "6px",
+                                textShadow: "0 1px 1px rgba(0, 0, 0, 0.18)",
                               }}
                             >
-                              <ShoppingBag size={14} />
+                              <ShoppingBag size={14} strokeWidth={2.2} />
                               <span>
                                 {isTa
                                   ? `கார்ட்டில் (${existingInCart.quantity})`
@@ -1389,19 +1404,27 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                               }
                               aria-label={isTa ? "அதிகரிக்க" : "Increase quantity"}
                               style={{
-                                width: "32px",
-                                height: "32px",
-                                borderRadius: "6px",
-                                border: "none",
-                                backgroundColor: "rgba(255,255,255,0.12)",
+                                width: "34px",
+                                height: "34px",
+                                borderRadius: "7px",
+                                border: "1px solid rgba(255, 255, 255, 0.22)",
+                                backgroundColor: "rgba(255, 255, 255, 0.14)",
                                 color: "#FFFFFF",
                                 display: "flex",
                                 alignItems: "center",
                                 justifyContent: "center",
                                 cursor: "pointer",
+                                boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18)",
+                                transition: "background-color 0.15s ease",
+                              }}
+                              onMouseEnter={(e) => {
+                                e.currentTarget.style.backgroundColor = "rgba(255, 255, 255, 0.26)";
+                              }}
+                              onMouseLeave={(e) => {
+                                e.currentTarget.style.backgroundColor = "rgba(255, 255, 255, 0.14)";
                               }}
                             >
-                              <Plus size={14} />
+                              <Plus size={14} strokeWidth={2.4} />
                             </button>
                           </div>
                         );
@@ -1430,20 +1453,35 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                             alignItems: "center",
                             justifyContent: "center",
                             gap: "8px",
-                            backgroundColor: "#141612",
+                            background:
+                              "linear-gradient(135deg, #B88528 0%, #D99B26 52%, #9E6F1B 100%)",
                             color: "#FFFFFF",
-                            border: "1px solid #141612",
-                            borderRadius: "8px",
-                            height: "42px",
+                            border: "1px solid #9A6C18",
+                            borderRadius: "10px",
+                            height: "44px",
                             padding: "0 14px",
                             fontSize: "13px",
                             fontWeight: 700,
+                            letterSpacing: "0.02em",
                             cursor: "pointer",
                             boxSizing: "border-box",
+                            boxShadow:
+                              "0 4px 12px rgba(158, 111, 27, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.3)",
+                            textShadow: "0 1px 1px rgba(0, 0, 0, 0.15)",
                             transition: "all 0.2s ease",
                           }}
+                          onMouseEnter={(e) => {
+                            e.currentTarget.style.transform = "translateY(-1px)";
+                            e.currentTarget.style.boxShadow =
+                              "0 6px 16px rgba(158, 111, 27, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.38)";
+                          }}
+                          onMouseLeave={(e) => {
+                            e.currentTarget.style.transform = "translateY(0)";
+                            e.currentTarget.style.boxShadow =
+                              "0 4px 12px rgba(158, 111, 27, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.3)";
+                          }}
                         >
-                          <ShoppingBag size={15} strokeWidth={2} />
+                          <ShoppingBag size={15} strokeWidth={2.2} />
                           <span>{isTa ? "கார்ட்டில் சேர்" : "Add to Cart"}</span>
                         </button>
                       );
@@ -1464,16 +1502,27 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
-                        backgroundColor: "#F2F8F4",
+                        background:
+                          "linear-gradient(180deg, #F5FBF7 0%, #E6F4EB 100%)",
                         color: "#166534",
-                        border: "1px solid #C2DEC9",
-                        borderRadius: "8px",
-                        width: "42px",
-                        height: "42px",
+                        border: "1px solid #B7DFC2",
+                        borderRadius: "10px",
+                        width: "44px",
+                        height: "44px",
                         flexShrink: 0,
                         textDecoration: "none",
                         boxSizing: "border-box",
+                        boxShadow:
+                          "0 2px 8px rgba(22, 101, 52, 0.08), inset 0 1px 0 #FFFFFF",
                         transition: "all 0.2s ease",
+                      }}
+                      onMouseEnter={(e) => {
+                        e.currentTarget.style.transform = "translateY(-1px)";
+                        e.currentTarget.style.borderColor = "#8EC79E";
+                      }}
+                      onMouseLeave={(e) => {
+                        e.currentTarget.style.transform = "translateY(0)";
+                        e.currentTarget.style.borderColor = "#B7DFC2";
                       }}
                     >
                       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
