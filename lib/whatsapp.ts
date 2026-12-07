@@ -64,3 +64,59 @@ export function createGeneralEnquiryUrl(language: "en" | "ta" = "en") {
       : "Hello VS Organic, I would like to ask about your products and available pack sizes. Please press Send in WhatsApp to submit this enquiry."
   );
 }
+
+export type CartOrderItem = {
+  nameEn: string;
+  nameTa: string;
+  variantEn: string;
+  variantTa: string;
+  price: number;
+  quantity: number;
+};
+
+export function createCartOrderUrl(
+  items: CartOrderItem[],
+  language: "en" | "ta" = "en"
+) {
+  if (!items.length) {
+    return createGeneralEnquiryUrl(language);
+  }
+
+  const totalItems = items.reduce((sum, item) => sum + item.quantity, 0);
+  const totalAmount = items.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0
+  );
+
+  const itemLines = items.map((item, idx) => {
+    const name = language === "ta" ? item.nameTa : item.nameEn;
+    const variant = language === "ta" ? item.variantTa : item.variantEn;
+    const lineTotal = item.price * item.quantity;
+    return `${idx + 1}. ${name} (${variant}) × ${item.quantity} — ₹${item.price} = ₹${lineTotal}`;
+  });
+
+  const lines =
+    language === "ta"
+      ? [
+          "வணக்கம் VS Organic! கீழ்க்கண்ட பொருட்களை ஆர்டர் செய்ய விரும்புகிறேன்:",
+          "",
+          ...itemLines,
+          "",
+          `மொத்த பொருட்கள்: ${totalItems}`,
+          `மொத்த தொகை: ₹${totalAmount}`,
+          "",
+          "தயவுசெய்து இருப்பு மற்றும் டெலிவரி விவரங்களை உறுதிப்படுத்தவும்.",
+        ]
+      : [
+          "Hello VS Organic! I would like to place an order for the following items:",
+          "",
+          ...itemLines,
+          "",
+          `Total Items: ${totalItems}`,
+          `Total Amount: ₹${totalAmount}`,
+          "",
+          "Please confirm availability and delivery details.",
+        ];
+
+  return createWhatsAppUrl(lines.join("\n"));
+}

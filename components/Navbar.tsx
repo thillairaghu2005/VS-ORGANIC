@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { useCart } from "@/context/CartContext";
 import SearchModal from "./SearchModal";
 import { createGeneralEnquiryUrl } from "@/lib/whatsapp";
 import {
@@ -16,6 +17,7 @@ import {
   Sparkles,
   ArrowRight,
   ShieldCheck,
+  ShoppingBag,
 } from "lucide-react";
 
 interface NavbarProps {
@@ -30,6 +32,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
   const [scrolled, setScrolled] = useState(false);
 
   const { language, setLanguage } = useLanguage();
+  const { totalItems, openCart } = useCart();
   const isTa = language === "ta";
 
   useEffect(() => {
@@ -907,6 +910,54 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
               }}
             >
               {isTa ? "English" : "தமிழ்"}
+            </button>
+
+            {/* Cart Drawer Trigger Button */}
+            <button
+              type="button"
+              onClick={openCart}
+              style={{
+                position: "relative",
+                backgroundColor: "#FAF7F2",
+                border: "1px solid #ECE7DD",
+                cursor: "pointer",
+                color: "#141612",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                width: "36px",
+                height: "36px",
+                borderRadius: "50%",
+                transition: "transform 0.2s, background-color 0.2s",
+              }}
+              title={isTa ? "கார்ட் பார்க்க" : "Open Cart"}
+              aria-label={isTa ? "கார்ட் பார்க்க" : "Open Cart"}
+            >
+              <ShoppingBag size={18} strokeWidth={1.9} />
+              {totalItems > 0 && (
+                <span
+                  style={{
+                    position: "absolute",
+                    top: "-4px",
+                    right: "-4px",
+                    minWidth: "18px",
+                    height: "18px",
+                    padding: "0 4px",
+                    borderRadius: "999px",
+                    backgroundColor: "#166534",
+                    color: "#FFFFFF",
+                    fontSize: "10px",
+                    fontWeight: 800,
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    border: "2px solid #FFFFFF",
+                    boxSizing: "border-box",
+                  }}
+                >
+                  {totalItems}
+                </span>
+              )}
             </button>
 
             {/* WhatsApp Direct Order Action Button */}

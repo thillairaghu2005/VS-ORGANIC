@@ -2,6 +2,8 @@
 
 import React from "react";
 import { LanguageProvider } from "@/context/LanguageContext";
+import { CartProvider } from "@/context/CartContext";
+import CartDrawer from "@/components/CartDrawer";
 import LanguageSelectModal from "@/components/LanguageSelectModal";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
@@ -49,6 +51,9 @@ function HomeContent() {
       {/* 7. Bottom Floating & Mobile WhatsApp Order Pill */}
       <FloatingCTA />
 
+      {/* Slide-over Order Cart Drawer */}
+      <CartDrawer />
+
       <style jsx global>{`
         @media (max-width: 768px) {
           .main-page-wrapper {
@@ -63,7 +68,9 @@ function HomeContent() {
 export default function Home() {
   return (
     <LanguageProvider>
-      <HomeContent />
+      <CartProvider>
+        <HomeContent />
+      </CartProvider>
     </LanguageProvider>
   );
 }
