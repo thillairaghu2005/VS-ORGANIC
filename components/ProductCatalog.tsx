@@ -203,6 +203,47 @@ export const PRODUCTS_DATA: ProductItem[] = [
     wholesaleNotesTa: "1 கிலோ, அரை கிலோ மற்றும் கால் கிலோ அளவுகளில் கிடைக்கும்.",
   },
 
+  // 4B. PURE COW GHEE
+  {
+    id: "pure-ghee",
+    nameEn: "Pure Cow Ghee",
+    nameTa: "சுத்தமான பசு நெய்",
+    category: "essential",
+    brand: "VS Organic Heritage",
+    brandTa: "வி.எஸ் பாரம்பரியம்",
+    image: "/images/products/pure-ghee.jpg",
+    subEn: "Traditional Bilona Granular Cow Ghee",
+    subTa: "பாரம்பரிய மணல் மணலான பசு நெய்",
+    badge: "SIGNATURE",
+    badgeTa: "சிறப்பு தரம்",
+    badgeType: "gold",
+    rating: 5.0,
+    reviewCount: 218,
+    basePrice: 700,
+    sizes: [
+      { label: "1 kg", labelTa: "1 கிலோ", price: 700, originalPrice: 780, packaging: "Glass / PET Jar", sizeKey: "1kg" },
+      { label: "½ kg", labelTa: "அரை கிலோ (½ kg)", price: 350, originalPrice: 390, packaging: "Jar", sizeKey: "0.5kg" },
+      { label: "¼ kg", labelTa: "கால் கிலோ (¼ kg)", price: 175, originalPrice: 200, packaging: "Jar", sizeKey: "0.25kg" },
+    ],
+    taglineEn: "Rich Aroma & Pure Golden Nutrition",
+    taglineTa: "மணமும் சுவையும் நிறைந்த தூய பசு நெய்",
+    descEn:
+      "Slow-simmered traditional cow ghee with rich granular texture and natural golden aroma. Ideal for daily cooking, sweets, and children's nutrition.",
+    descTa:
+      "பாரம்பரிய முறையில் காய்ச்சப்பட்ட மணல் மணலான தூய பசு நெய். சமையல், இனிப்புகள் மற்றும் குழந்தைகளின் ஆரோக்கியத்திற்கு மிகவும் சிறந்தது.",
+    packagingTypes: ["Jar"],
+    specsEn: [
+      { label: "Purity", value: "100% Pure Cow Milk Fat" },
+      { label: "Preservatives", value: "Zero Additives or Colors" },
+    ],
+    specsTa: [
+      { label: "தரம்", value: "100% தூய பசும்பால் நெய்" },
+      { label: "கலப்படம்", value: "எவ்வித கலப்படமும் இல்லை" },
+    ],
+    wholesaleNotesEn: "Available in 1 kg (₹700), ½ kg (₹350), and ¼ kg (₹175) jars.",
+    wholesaleNotesTa: "1 கிலோ (₹700), அரை கிலோ (₹350), கால் கிலோ (₹175) அளவுகளில் கிடைக்கும்.",
+  },
+
   // 5. GROUNDNUT OIL
   {
     id: "groundnut-oil",
@@ -763,8 +804,8 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
               key: "all" as const,
               titleEn: "All Products",
               titleTa: "அனைத்து தயாரிப்புகள்",
-              count: "15 Items",
-              countTa: "15 பொருட்கள்",
+              count: "16 Items",
+              countTa: "16 பொருட்கள்",
               subEn: "Complete Organic Range",
               subTa: "முழு ஆர்கானிக் தொகுப்பு",
               image: null,
@@ -785,12 +826,12 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
             },
             {
               key: "essential" as const,
-              titleEn: "Jaggery & Sugar",
-              titleTa: "வெல்லம் & சர்க்கரை",
-              count: "4 Items",
-              countTa: "4 பொருட்கள்",
-              subEn: "Karuppatti, Vellam, Country Sugar",
-              subTa: "கருப்பட்டி, வெல்லம், நாட்டு சர்க்கரை",
+              titleEn: "Ghee, Jaggery & Sugar",
+              titleTa: "நெய், வெல்லம் & சர்க்கரை",
+              count: "5 Items",
+              countTa: "5 பொருட்கள்",
+              subEn: "Cow Ghee, Karuppatti, Vellam",
+              subTa: "பசு நெய், கருப்பட்டி, வெல்லம்",
               image: "/images/products/palm-jaggery-powder.jpg",
               accent: "#9E6F1B",
               bg: "#FBF7EE",

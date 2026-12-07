@@ -21,7 +21,7 @@ interface Branch {
   id: string;
   nameEn: string;
   nameTa: string;
-  region: "Bengaluru" | "Interstate & Hubs";
+  region: "Main Branch" | "Chennai & TN" | "Bengaluru";
   cityEn: string;
   cityTa: string;
   addressEn: string;
@@ -41,208 +41,188 @@ interface Branch {
 const BRANCHES_DATA: Branch[] = [
   {
     id: "b1",
-    nameEn: "Bengaluru Central Hub",
-    nameTa: "பெங்களூரு மத்திய விநியோக மையம்",
-    region: "Bengaluru",
-    cityEn: "Bengaluru, Karnataka",
-    cityTa: "பெங்களூரு, கர்நாடகா",
-    addressEn: "APMC Yard Commercial Complex, Yeshwanthpur",
-    addressTa: "APMC யார்டு வணிக வளாகம், யஷ்வந்த்பூர்",
-    hubTypeEn: "Logistics & Wholesale Depot",
-    hubTypeTa: "மொத்த விற்பனை & போக்குவரத்து மையம்",
+    nameEn: "Parvathi Nagar, Mudichur (Main Branch)",
+    nameTa: "பார்வதி நகர், முடிச்சூர் (முதன்மை கிளை)",
+    region: "Main Branch",
+    cityEn: "Old Perungalathur, Chennai - 600048",
+    cityTa: "பழைய பெருங்களத்தூர், சென்னை - 600048",
+    addressEn: "No. 24, Mudichur Road, Parvathi Nagar, Old Perungalathur, Chennai - 600048",
+    addressTa: "எண். 24, முடிச்சூர் ரோடு, பார்வதி நகர், பழைய பெருங்களத்தூர், சென்னை - 600048",
+    hubTypeEn: "Main Branch & Direct Mill Store",
+    hubTypeTa: "முதன்மை கிளை & நேரடி ஆலை விற்பனையகம்",
     contact: "9150766377",
-    timingsEn: "Mon – Sat: 8:00 AM – 8:30 PM",
-    timingsTa: "திங்கள் – சனி: காலை 8:00 – இரவு 8:30",
-    focusEn: "Primary B2B depot for 15kg/16L tins supplying supermarkets, grocers & retail stores.",
-    focusTa: "பல்பொருள் அங்காடிகள் மற்றும் ஆர்கானிக் கடைகளுக்கு 15 கிலோ வணிக டின் விரைவு விநியோகம்.",
-    badge: "CENTRAL DEPOT",
-    badgeTa: "முதன்மை மையம்",
+    timingsEn: "Mon – Sun: 8:00 AM – 9:00 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:00 – இரவு 9:00",
+    focusEn: "Headquarters & flagship outlet for wood-pressed chekku oils, pure cow ghee, jaggery, and wholesale orders.",
+    focusTa: "மரச்செக்கு எண்ணெய்கள், சுத்தமான பசு நெய், வெல்லம் மற்றும் மொத்த ஆர்டர்களுக்கான முதன்மை கிளை.",
+    badge: "MAIN BRANCH",
+    badgeTa: "முதன்மை கிளை",
     badgeColor: "#9E6F1B",
   },
   {
     id: "b2",
-    nameEn: "Jayanagar Branch",
-    nameTa: "ஜெயநகர் கிளை",
-    region: "Bengaluru",
-    cityEn: "Bengaluru, Karnataka",
-    cityTa: "பெங்களூரு, கர்நாடகா",
-    addressEn: "4th Block Commercial Main Road, Jayanagar",
-    addressTa: "4வது பிளாக் மெயின் ரோடு, ஜெயநகர்",
-    hubTypeEn: "Retail Experience Store",
-    hubTypeTa: "சில்லறை விற்பனை & வாடிக்கையாளர் மையம்",
+    nameEn: "Attcompany Stop",
+    nameTa: "அட்டகம்பெனி ஸ்டாப் கிளை",
+    region: "Chennai & TN",
+    cityEn: "Mudichur, Tamil Nadu - 600048",
+    cityTa: "முடிச்சூர், தமிழ்நாடு - 600048",
+    addressEn: "No. 32, Attacompany Stop, Mudichur, Tamil Nadu - 600048",
+    addressTa: "எண். 32, அட்டகம்பெனி ஸ்டாப், முடிச்சூர், தமிழ்நாடு - 600048",
+    hubTypeEn: "Sub-Branch Retail Outlet",
+    hubTypeTa: "துணை கிளை சில்லறை விற்பனையகம்",
     contact: "9655336376",
-    timingsEn: "Mon – Sun: 9:00 AM – 9:00 PM",
-    timingsTa: "திங்கள் – ஞாயிறு: காலை 9:00 – இரவு 9:00",
-    focusEn: "Direct refilling counter, cold-pressed glass bottles, and family trial packs.",
-    focusTa: "நேரடி மறுநிரப்புதல் வசதி, கண்ணாடி பாட்டில் மற்றும் குடும்ப பயன்பாட்டு பேக்குகள்.",
-    badge: "RETAIL OUTLET",
-    badgeTa: "சில்லறை கிளை",
+    timingsEn: "Mon – Sun: 8:30 AM – 8:30 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 8:30",
+    focusEn: "Fresh cold-pressed oils, cow ghee, country sugar, and organic dals for Mudichur households.",
+    focusTa: "முடிச்சூர் பகுதி குடும்பங்களுக்கான மரச்செக்கு எண்ணெய், பசு நெய் மற்றும் பருப்பு வகைகள்.",
+    badge: "SUB BRANCH",
+    badgeTa: "துணை கிளை",
     badgeColor: "#166534",
   },
   {
     id: "b3",
-    nameEn: "Whitefield Unit",
-    nameTa: "ஒயிட்பீல்ட் வணிக விநியோகம்",
-    region: "Bengaluru",
-    cityEn: "Bengaluru, Karnataka",
-    cityTa: "பெங்களூரு, கர்நாடகா",
-    addressEn: "ITPL Main Road, Hoodi Industrial Area",
-    addressTa: "ITPL மெயின் ரோடு, ஹூடி இண்டஸ்ட்ரியல்",
-    hubTypeEn: "B2B Supply Point",
-    hubTypeTa: "B2B மொத்த சப்ளை மையம்",
+    nameEn: "New Perungalathur",
+    nameTa: "புதிய பெருங்களத்தூர் கிளை",
+    region: "Chennai & TN",
+    cityEn: "Tambaram, Chennai",
+    cityTa: "தாம்பரம், சென்னை",
+    addressEn: "No. 2, Sathyamurthy Street, New Perungalathur, Tambaram, Chennai",
+    addressTa: "எண். 2, சத்தியமூர்த்தி தெரு, புதிய பெருங்களத்தூர், தாம்பரம், சென்னை",
+    hubTypeEn: "Sub-Branch Retail Outlet",
+    hubTypeTa: "துணை கிளை சில்லறை விற்பனையகம்",
     contact: "9150766377",
-    timingsEn: "Mon – Sat: 8:30 AM – 8:00 PM",
-    timingsTa: "திங்கள் – சனி: காலை 8:30 – இரவு 8:00",
-    focusEn: "Commercial 15kg tin supplies for catering firms, corporate canteens, and cafes.",
-    focusTa: "உணவகங்கள் மற்றும் கார்ப்பரேட் சிற்றுண்டிச்சாலைகளுக்கு 15 கிலோ டின் நேரடி சப்ளை.",
-    badge: "B2B HUB",
-    badgeTa: "மொத்த விநியோகம்",
-    badgeColor: "#141612",
+    timingsEn: "Mon – Sun: 8:30 AM – 8:30 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 8:30",
+    focusEn: "Convenient Tambaram & New Perungalathur pickup and local delivery for all VS Organic essentials.",
+    focusTa: "புதிய பெருங்களத்தூர் & தாம்பரம் பகுதிகளுக்கான நேரடி விற்பனை மற்றும் டெலிவரி மையம்.",
+    badge: "SUB BRANCH",
+    badgeTa: "துணை கிளை",
+    badgeColor: "#166534",
   },
   {
     id: "b4",
-    nameEn: "Electronic City Center",
-    nameTa: "எலக்ட்ரானிக் சிட்டி கிளை",
-    region: "Bengaluru",
-    cityEn: "Bengaluru, Karnataka",
-    cityTa: "பெங்களூரு, கர்நாடகா",
-    addressEn: "Phase 1 Neeladri Road, Electronic City",
-    addressTa: "பேஸ் 1 நீலாத்ரி ரோடு, எலக்ட்ரானிக் சிட்டி",
-    hubTypeEn: "Retail & Local Delivery",
-    hubTypeTa: "சில்லறை & டெலிவரி மையம்",
+    nameEn: "Kamarajar, Old Perungalathur",
+    nameTa: "காமராஜர் சாலை, பழைய பெருங்களத்தூர்",
+    region: "Chennai & TN",
+    cityEn: "Old Perungalathur, Tamil Nadu - 600063",
+    cityTa: "பழைய பெருங்களத்தூர், தமிழ்நாடு - 600063",
+    addressEn: "Kamaraj Road, New Perungalathur, Old Perungalathur, Tamil Nadu - 600063",
+    addressTa: "காமராஜ் ரோடு, புதிய பெருங்களத்தூர், பழைய பெருங்களத்தூர், தமிழ்நாடு - 600063",
+    hubTypeEn: "Sub-Branch Retail Outlet",
+    hubTypeTa: "துணை கிளை சில்லறை விற்பனையகம்",
     contact: "9655336376",
-    timingsEn: "Mon – Sun: 9:00 AM – 8:30 PM",
-    timingsTa: "திங்கள் – ஞாயிறு: காலை 9:00 – இரவு 8:30",
-    focusEn: "Express same-day residential delivery for 1L bottles and 5L jerrycans across South BLR.",
-    focusTa: "தெற்கு பெங்களூரு குடியிருப்பு பகுதிகளுக்கு 1L மற்றும் 5L விரைவு டோர் டெலிவரி.",
-    badge: "EXPRESS STORE",
-    badgeTa: "விரைவு கிளை",
-    badgeColor: "#C48A27",
+    timingsEn: "Mon – Sun: 8:30 AM – 8:30 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 8:30",
+    focusEn: "Daily household refills for groundnut, sesame, and coconut oils along with pure jaggery & pulses.",
+    focusTa: "கடலை, நல்லெண்ணெய், தேங்காய் எண்ணெய் மற்றும் இயற்கை வெல்லம் நேரடி விற்பனை.",
+    badge: "SUB BRANCH",
+    badgeTa: "துணை கிளை",
+    badgeColor: "#166534",
   },
   {
     id: "b5",
-    nameEn: "Salem Central Plant",
-    nameTa: "சேலம் முதன்மை உற்பத்தி ஆலை",
-    region: "Interstate & Hubs",
-    cityEn: "Salem, Tamil Nadu",
-    cityTa: "சேலம், தமிழ்நாடு",
-    addressEn: "Vagai Chekku Industrial Estate, Omalur Road",
-    addressTa: "வாகை மரச்செக்கு வளாகம், ஓமலூர் ரோடு",
-    hubTypeEn: "Main Production Facility",
-    hubTypeTa: "பாரம்பரிய மரச்செக்கு உற்பத்தி ஆலை",
+    nameEn: "Varadharajapuram",
+    nameTa: "வரதராஜபுரம் கிளை",
+    region: "Chennai & TN",
+    cityEn: "Chennai - 600048",
+    cityTa: "சென்னை - 600048",
+    addressEn: "Krishna Nagar Rd, Varadharajapuram, Chennai - 600048",
+    addressTa: "கிருஷ்ணா நகர் ரோடு, வரதராஜபுரம், சென்னை - 600048",
+    hubTypeEn: "Sub-Branch Retail Outlet",
+    hubTypeTa: "துணை கிளை சில்லறை விற்பனையகம்",
     contact: "9150766377",
-    timingsEn: "24/7 Production & Intake Facility",
-    timingsTa: "24/7 உற்பத்தி மற்றும் நேரடி கொள்முதல்",
-    focusEn: "Primary wood chekku pressing plant, native seed testing, and high-volume dispatch.",
-    focusTa: "வாகை மரச்செக்கு பிழிதல், தரப்பரிசோதனை மற்றும் மாநில அளவிலான மொத்த சரக்கு அனுப்புதல்.",
-    badge: "MAIN PLANT",
-    badgeTa: "முதன்மை ஆலை",
+    timingsEn: "Mon – Sun: 8:30 AM – 8:30 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 8:30",
+    focusEn: "Serving Varadharajapuram & Mudichur neighborhoods with fresh chekku oils and pure cow ghee.",
+    focusTa: "வரதராஜபுரம் பகுதிக்கு சுத்தமான மரச்செக்கு எண்ணெய் மற்றும் பசு நெய் விற்பனை.",
+    badge: "SUB BRANCH",
+    badgeTa: "துணை கிளை",
     badgeColor: "#166534",
   },
   {
     id: "b6",
-    nameEn: "Coimbatore Branch",
-    nameTa: "கோயம்புத்தூர் கிளை",
-    region: "Interstate & Hubs",
-    cityEn: "Coimbatore, Tamil Nadu",
-    cityTa: "கோயம்புத்தூர், தமிழ்நாடு",
-    addressEn: "Mettupalayam Road, Commercial Trade Hub",
-    addressTa: "மேட்டுப்பாளையம் ரோடு வணிக வளாகம்",
-    hubTypeEn: "Wholesale Mandi Depot",
-    hubTypeTa: "மொத்த மண்டி விநியோகம்",
+    nameEn: "Kalpakkam",
+    nameTa: "கல்பாக்கம் கிளை",
+    region: "Chennai & TN",
+    cityEn: "Anupuram, Kalpakkam",
+    cityTa: "அனுபுரம், கல்பாக்கம்",
+    addressEn: "Anupuram Main Road, Township (Opposite VS Complex)",
+    addressTa: "அனுபுரம் மெயின் ரோடு, டவுன்ஷிப் (VS காம்ப்ளக்ஸ் எதிரில்)",
+    hubTypeEn: "Sub-Branch Retail Outlet",
+    hubTypeTa: "துணை கிளை சில்லறை விற்பனையகம்",
     contact: "9655336376",
-    timingsEn: "Mon – Sat: 7:30 AM – 8:00 PM",
-    timingsTa: "திங்கள் – சனி: காலை 7:30 – இரவு 8:00",
-    focusEn: "Bulk trading in sulphur-free coconut oil and gingelly oil for sweet makers and mandis.",
-    focusTa: "தேங்காய் எண்ணெய் மற்றும் நல்லெண்ணெய் மொத்த வர்த்தகம் & இனிப்பக உற்பத்தியாளர்கள் சப்ளை.",
-    badge: "MANDI DEPOT",
-    badgeTa: "மண்டி மையம்",
-    badgeColor: "#9E6F1B",
+    timingsEn: "Mon – Sun: 8:30 AM – 8:30 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 8:30",
+    focusEn: "Full range of cold-pressed oils, karuppatti, pure cow ghee, and unpolished dals for Kalpakkam township.",
+    focusTa: "கல்பாக்கம் மற்றும் அனுபுரம் டவுன்ஷிப் மக்களுக்கான அனைத்து ஆர்கானிக் தயாரிப்புகளும் கிடைக்கும்.",
+    badge: "SUB BRANCH",
+    badgeTa: "துணை கிளை",
+    badgeColor: "#166534",
   },
   {
     id: "b7",
-    nameEn: "Chennai Metro Outlet",
-    nameTa: "சென்னை மெட்ரோ கிளை",
-    region: "Interstate & Hubs",
-    cityEn: "Chennai, Tamil Nadu",
-    cityTa: "சென்னை, தமிழ்நாடு",
-    addressEn: "Poonamallee High Road, Koyambedu Corridor",
-    addressTa: "பூந்தமல்லி ஹை ரோடு, கோயம்பேடு",
-    hubTypeEn: "Retail & Wholesale Hub",
-    hubTypeTa: "சில்லறை & மொத்த விற்பனை கிளை",
+    nameEn: "Thiruporur",
+    nameTa: "திருப்போரூர் கிளை",
+    region: "Chennai & TN",
+    cityEn: "Thiruporur, Tamil Nadu - 603110",
+    cityTa: "திருப்போரூர், தமிழ்நாடு - 603110",
+    addressEn: "38, OMR Rd, Opposite to Kailasanathar Malai Kovil Arch, Vadakku Mada Veethi, Thiruporur, Tamil Nadu - 603110",
+    addressTa: "38, OMR ரோடு, கைலாசநாதர் மலை கோவில் வளைவு எதிரில், வடக்கு மாட வீதி, திருப்போரூர் - 603110",
+    hubTypeEn: "Sub-Branch Retail Outlet",
+    hubTypeTa: "துணை கிளை சில்லறை விற்பனையகம்",
     contact: "9150766377",
-    timingsEn: "Mon – Sat: 8:00 AM – 9:00 PM",
-    timingsTa: "திங்கள் – சனி: காலை 8:00 – இரவு 9:00",
-    focusEn: "Direct delivery for supermarket chains, organic grocers, and catering accounts.",
-    focusTa: "சூப்பர் மார்க்கெட் சப்ளை, ஆர்கானிக் அங்காடிகள் மற்றும் கேட்ரிங் மொத்த ஆர்டர்கள்.",
-    badge: "METRO HUB",
-    badgeTa: "மெட்ரோ கிளை",
-    badgeColor: "#141612",
+    timingsEn: "Mon – Sun: 8:30 AM – 8:30 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 8:30",
+    focusEn: "OMR corridor retail store offering fresh chekku oils, lamp oil, jaggery, and cow ghee.",
+    focusTa: "OMR சாலையில் மரச்செக்கு எண்ணெய், தீப எண்ணெய், கருப்பட்டி மற்றும் பசு நெய் விற்பனை.",
+    badge: "SUB BRANCH",
+    badgeTa: "துணை கிளை",
+    badgeColor: "#166534",
   },
   {
     id: "b8",
-    nameEn: "Erode Jaggery Center",
-    nameTa: "ஈரோடு வெல்ல விநியோக மையம்",
-    region: "Interstate & Hubs",
-    cityEn: "Erode, Tamil Nadu",
-    cityTa: "ஈரோடு, தமிழ்நாடு",
-    addressEn: "Sugarcane Mandi Circle, Perundurai Bypass",
-    addressTa: "கரும்பு மண்டி வட்டம், பெருந்துறை பைபாஸ்",
-    hubTypeEn: "Agri-Procurement Hub",
-    hubTypeTa: "கரும்பு விவசாய கொள்முதல் மையம்",
+    nameEn: "Bharati Nagar",
+    nameTa: "பாரதி நகர் கிளை",
+    region: "Chennai & TN",
+    cityEn: "Tambaram, Chennai - 600048",
+    cityTa: "தாம்பரம், சென்னை - 600048",
+    addressEn: "Bharathi Nagar, Krishna Nagar, Tambaram, Chennai - 600048",
+    addressTa: "பாரதி நகர், கிருஷ்ணா நகர், தாம்பரம், சென்னை - 600048",
+    hubTypeEn: "Sub-Branch Retail Outlet",
+    hubTypeTa: "துணை கிளை சில்லறை விற்பனையகம்",
     contact: "9655336376",
-    timingsEn: "Mon – Sat: 8:00 AM – 7:30 PM",
-    timingsTa: "திங்கள் – சனி: காலை 8:00 – இரவு 7:30",
-    focusEn: "Pure sugarcane procurement, chemical-free jaggery powder and solid achu jaggery dispatch.",
-    focusTa: "நாட்டு சர்க்கரை, அச்சு வெல்லம் தயாரிப்பு மற்றும் நேரடி மூட்டை பேக்கிங் விநியோகம்.",
-    badge: "AGRI HUB",
-    badgeTa: "விவசாய மையம்",
-    badgeColor: "#965F2F",
+    timingsEn: "Mon – Sun: 8:30 AM – 8:30 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 8:30",
+    focusEn: "Neighborhood store in Tambaram serving pure wood-pressed oils, ghee, and organic staples.",
+    focusTa: "தாம்பரம் பாரதி நகர் பகுதி மக்களுக்கான நேரடி ஆர்கானிக் விற்பனையகம்.",
+    badge: "SUB BRANCH",
+    badgeTa: "துணை கிளை",
+    badgeColor: "#166534",
   },
   {
     id: "b9",
-    nameEn: "Tirupur Wholesale Depot",
-    nameTa: "திருப்பூர் மொத்த விற்பனை மையம்",
-    region: "Interstate & Hubs",
-    cityEn: "Tirupur, Tamil Nadu",
-    cityTa: "திருப்பூர், தமிழ்நாடு",
-    addressEn: "Kangeyam Road Commercial Complex",
-    addressTa: "காங்கேயம் ரோடு வணிக வளாகம்",
-    hubTypeEn: "Commercial Supply Center",
-    hubTypeTa: "வணிக சப்ளை மையம்",
+    nameEn: "Bengaluru – KR Puram",
+    nameTa: "பெங்களூரு – கே.ஆர் புரம் கிளை",
+    region: "Bengaluru",
+    cityEn: "Krishnarajapuram, Bengaluru - 560036",
+    cityTa: "கிருஷ்ணராஜபுரம், பெங்களூரு - 560036",
+    addressEn: "Basavanapura Main Rd, Nisarga Layout, SR Layout, Lakshmipuram, Krishnarajapuram, Bengaluru, Karnataka - 560036",
+    addressTa: "பசவனபுரா மெயின் ரோடு, நிசர்கா லேஅவுட், SR லேஅவுட், லட்சுமிபுரம், கே.ஆர்.புரம், பெங்களூரு - 560036",
+    hubTypeEn: "Bengaluru Regional Branch",
+    hubTypeTa: "பெங்களூரு மண்டல கிளை",
     contact: "9150766377",
-    timingsEn: "Mon – Sat: 8:00 AM – 8:00 PM",
-    timingsTa: "திங்கள் – சனி: காலை 8:00 – இரவு 8:00",
-    focusEn: "High-volume tin supply for textile canteen dining halls, institutions & bakeries.",
-    focusTa: "கேண்டீன்கள், பேக்கரிகள் மற்றும் மொத்த நிறுவன பயன்பாட்டுக்கான 15kg டின் விநியோகம்.",
-    badge: "COMMERCIAL",
-    badgeTa: "வணிக மையம்",
+    timingsEn: "Mon – Sun: 8:30 AM – 9:00 PM",
+    timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 9:00",
+    focusEn: "Direct Bengaluru retail & wholesale supply of Tamil Nadu wood-pressed oils, cow ghee, and jaggery.",
+    focusTa: "பெங்களூரு வாடிக்கையாளர்களுக்கு தமிழ்நாடு மரச்செக்கு எண்ணெய், பசு நெய் மற்றும் கருப்பட்டி நேரடி விநியோகம்.",
+    badge: "BENGALURU BRANCH",
+    badgeTa: "பெங்களூரு கிளை",
     badgeColor: "#141612",
-  },
-  {
-    id: "b10",
-    nameEn: "Hosur Corridor Hub",
-    nameTa: "ஓசூர் எல்லை விநியோக மையம்",
-    region: "Interstate & Hubs",
-    cityEn: "Hosur, Tamil Nadu",
-    cityTa: "ஓசூர், தமிழ்நாடு",
-    addressEn: "Bangalore-Salem National Highway Cross",
-    addressTa: "பெங்களூரு-சேலம் தேசிய நெடுஞ்சாலை சந்திப்பு",
-    hubTypeEn: "Interstate Cross-Dock",
-    hubTypeTa: "மாநிலங்களுக்கு இடையிலான விநியோக மையம்",
-    contact: "9655336376",
-    timingsEn: "Mon – Sat: 8:00 AM – 8:30 PM",
-    timingsTa: "திங்கள் – சனி: காலை 8:00 – இரவு 8:30",
-    focusEn: "Express corridor bridging Karnataka-Tamil Nadu freight logistics within 24 hours.",
-    focusTa: "கர்நாடகா மற்றும் தமிழ்நாடு மாநில எல்லை விரைவு சரக்கு போக்குவரத்து இணைப்பு மையம்.",
-    badge: "CROSS-DOCK",
-    badgeTa: "எல்லை மையம்",
-    badgeColor: "#C48A27",
   },
 ];
 
 export default function BranchesSection() {
-  const [selectedRegion, setSelectedRegion] = useState<"All" | "Bengaluru" | "Interstate & Hubs">("All");
+  const [selectedRegion, setSelectedRegion] = useState<"All" | "Main Branch" | "Chennai & TN" | "Bengaluru">("All");
   const { language } = useLanguage();
   const isTa = language === "ta";
 
@@ -279,7 +259,7 @@ export default function BranchesSection() {
           }}
         >
           <span className="eyebrow-text" style={{ display: "block", marginBottom: "8px" }}>
-            {isTa ? "10 நேரடி கிளைகள் & விநியோக நெட்வொர்க்" : "OUR 10 REGIONAL HUBS & BRANCH NETWORK"}
+            {isTa ? "முதன்மை & துணை கிளைகள் நெட்வொர்க்" : "OUR MAIN & SUB-BRANCH NETWORK"}
           </span>
 
           <h2
@@ -292,7 +272,7 @@ export default function BranchesSection() {
               marginBottom: "12px",
             }}
           >
-            {isTa ? "தென்னிந்தியா முழுவதும் 10 நேரடி விநியோக மையங்கள்" : "Strategically Located Across South India"}
+            {isTa ? "சென்னை, தமிழ்நாடு & பெங்களூரு நேரடி கிளைகள்" : "Visit Our Branches Across Chennai, TN & Bengaluru"}
           </h2>
 
           <p
@@ -304,8 +284,8 @@ export default function BranchesSection() {
             }}
           >
             {isTa
-              ? "பெங்களூரு, சேலம், சென்னை, கோயம்புத்தூர், ஈரோடு உள்ளிட்ட 10 கிளைகளில் சில்லறை பாட்டில் விற்பனை மற்றும் 15 கிலோ வணிக டின் நேரடி ஆலை சப்ளை."
-              : "Direct retail refilling counters, household pantry supplies, and commercial 15kg tin wholesale depots across Bengaluru and major South Indian industrial corridors."}
+              ? "முடிச்சூர் முதன்மை கிளை உட்பட பெருங்களத்தூர், தாம்பரம், கல்பாக்கம், திருப்போரூர் மற்றும் பெங்களூரு கே.ஆர்.புரம் கிளைகளில் நேரடி விற்பனை."
+              : "Walk into our Mudichur Main Branch or any of our 8 sub-branches across Perungalathur, Tambaram, Kalpakkam, Thiruporur, and Bengaluru KR Puram."}
           </p>
         </div>
 
@@ -349,10 +329,10 @@ export default function BranchesSection() {
             </div>
             <div>
               <span style={{ fontSize: "19px", fontWeight: 800, color: "#141612", lineHeight: 1.1, display: "block" }}>
-                10 Hubs
+                9 Branches
               </span>
               <span style={{ fontSize: "11.5px", color: "#6B6E66" }}>
-                {isTa ? "கர்நாடகா & தமிழ்நாடு" : "Bengaluru & South India"}
+                {isTa ? "1 முதன்மை + 8 துணை கிளைகள்" : "1 Main + 8 Sub-Branches"}
               </span>
             </div>
           </div>
@@ -490,7 +470,23 @@ export default function BranchesSection() {
             className={`btn-cta ${selectedRegion === "All" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
             style={{ flexShrink: 0 }}
           >
-            {isTa ? "அனைத்து 10 கிளைகள்" : "ALL 10 REGIONAL HUBS"}
+            {isTa ? "அனைத்து 9 கிளைகள்" : "ALL 9 BRANCHES"}
+          </button>
+
+          <button
+            onClick={() => setSelectedRegion("Main Branch")}
+            className={`btn-cta ${selectedRegion === "Main Branch" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
+            style={{ flexShrink: 0 }}
+          >
+            {isTa ? "முதன்மை கிளை (1)" : "MAIN BRANCH (1)"}
+          </button>
+
+          <button
+            onClick={() => setSelectedRegion("Chennai & TN")}
+            className={`btn-cta ${selectedRegion === "Chennai & TN" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
+            style={{ flexShrink: 0 }}
+          >
+            {isTa ? "சென்னை & தமிழ்நாடு கிளைகள் (7)" : "CHENNAI & TN SUB-BRANCHES (7)"}
           </button>
 
           <button
@@ -498,15 +494,7 @@ export default function BranchesSection() {
             className={`btn-cta ${selectedRegion === "Bengaluru" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
             style={{ flexShrink: 0 }}
           >
-            {isTa ? "பெங்களூரு கிளைகள் (4)" : "BENGALURU METRO UNITS (4)"}
-          </button>
-
-          <button
-            onClick={() => setSelectedRegion("Interstate & Hubs")}
-            className={`btn-cta ${selectedRegion === "Interstate & Hubs" ? "btn-cta-primary" : "btn-cta-secondary"} btn-cta-sm`}
-            style={{ flexShrink: 0 }}
-          >
-            {isTa ? "உற்பத்தி & பிற கிளைகள் (6)" : "INTERSTATE & MANDI HUBS (6)"}
+            {isTa ? "பெங்களூரு கிளை (1)" : "BENGALURU BRANCH (1)"}
           </button>
         </div>
 
