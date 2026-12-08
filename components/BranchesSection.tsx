@@ -754,13 +754,13 @@ export default function BranchesSection() {
             <div>
               <h4 style={{ fontSize: "14.5px", fontWeight: 700, color: "#141612", marginBottom: "3px" }}>
                 {isTa
-                  ? "சேலம் ஆலை ⇄ பெங்களூரு தினசரி நேரடி விரைவு சரக்கு இணைப்பு"
-                  : "Salem Production Mill ⇄ Bengaluru Daily Express Transit Corridor"}
+                  ? "தென்காசி ஆலை ⇄ சென்னை தினசரி நேரடி விரைவு சரக்கு இணைப்பு"
+                  : "Tenkasi Production Mill ⇄ Chennai Daily Express Transit Corridor"}
               </h4>
               <p style={{ fontSize: "12px", color: "#6B6E66", margin: 0 }}>
                 {isTa
-                  ? "மாநில எல்லைகளுக்கு இடையே இடைவிடாத விநியோகம் • 15kg டின் மொத்த ஆர்டர்கள் 24 முதல் 48 மணி நேரத்தில் வந்து சேரும்."
-                  : "Seamless logistics bridging Salem extraction with Bengaluru KR Puram & retail stores within 24-48 hours."}
+                  ? "தென்காசி ஆலையிலிருந்து சென்னை மற்றும் கிளைகளுக்கு நேரடி விநியோகம் • 15kg டின் மொத்த ஆர்டர்கள் 24 முதல் 48 மணி நேரத்தில் வந்து சேரும்."
+                  : "Seamless logistics bridging Tenkasi extraction with Chennai & retail stores within 24-48 hours."}
               </p>
             </div>
           </div>
