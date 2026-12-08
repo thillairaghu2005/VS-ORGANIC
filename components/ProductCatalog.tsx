@@ -3,7 +3,7 @@
 import React, { useState, useMemo } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useCart } from "@/context/CartContext";
-import { Package, LayoutGrid, ShoppingBag, Plus, Minus } from "lucide-react";
+import { Package, LayoutGrid, ShoppingCart, Plus, Minus } from "lucide-react";
 import { createProductOrderUrl } from "@/lib/whatsapp";
 
 export interface ProductItem {
@@ -28,7 +28,7 @@ export interface ProductItem {
     price: number;
     originalPrice: number;
     packaging: string;
-    sizeKey: "0.25kg" | "0.5kg" | "1kg";
+    sizeKey: "0.25kg" | "0.5kg" | "1kg" | "0.25L" | "0.5L" | "1L" | "5L";
   }[];
   taglineEn: string;
   taglineTa: string;
@@ -262,8 +262,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
     reviewCount: 248,
     basePrice: 250,
     sizes: [
-      { label: "1 kg", labelTa: "1 கிலோ", price: 250, originalPrice: 285, packaging: "Bottle / Pouch", sizeKey: "1kg" },
-      { label: "½ kg", labelTa: "அரை கிலோ (½ kg)", price: 125, originalPrice: 145, packaging: "Bottle", sizeKey: "0.5kg" },
+      { label: "1 Litre", labelTa: "1 லிட்டர்", price: 250, originalPrice: 285, packaging: "Bottle / Pouch", sizeKey: "1L" },
+      { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 125, originalPrice: 145, packaging: "Bottle", sizeKey: "0.5L" },
+      { label: "5 Litre", labelTa: "5 லிட்டர்", price: 1250, originalPrice: 1425, packaging: "Can / Jerrycan", sizeKey: "5L" },
     ],
     taglineEn: "Cold-Pressed Peanut Oil",
     taglineTa: "சுத்தமான நாட்டு நிலக்கடலை எண்ணெய்",
@@ -302,8 +303,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
     reviewCount: 215,
     basePrice: 330,
     sizes: [
-      { label: "1 kg", labelTa: "1 கிலோ", price: 330, originalPrice: 375, packaging: "Bottle", sizeKey: "1kg" },
-      { label: "½ kg", labelTa: "அரை கிலோ (½ kg)", price: 170, originalPrice: 195, packaging: "Bottle", sizeKey: "0.5kg" },
+      { label: "1 Litre", labelTa: "1 லிட்டர்", price: 330, originalPrice: 375, packaging: "Bottle", sizeKey: "1L" },
+      { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 175, originalPrice: 195, packaging: "Bottle", sizeKey: "0.5L" },
+      { label: "5 Litre", labelTa: "5 லிட்டர்", price: 1599, originalPrice: 1850, packaging: "Can / Jerrycan", sizeKey: "5L" },
     ],
     taglineEn: "Cold-Pressed Black Sesame Oil",
     taglineTa: "நாட்டு கருப்பு எள் & பனைவெல்லம்",
@@ -342,8 +344,8 @@ export const PRODUCTS_DATA: ProductItem[] = [
     reviewCount: 190,
     basePrice: 380,
     sizes: [
-      { label: "1 kg", labelTa: "1 கிலோ", price: 380, originalPrice: 430, packaging: "Bottle", sizeKey: "1kg" },
-      { label: "½ kg", labelTa: "அரை கிலோ (½ kg)", price: 190, originalPrice: 215, packaging: "Bottle", sizeKey: "0.5kg" },
+      { label: "1 Litre", labelTa: "1 லிட்டர்", price: 380, originalPrice: 430, packaging: "Bottle", sizeKey: "1L" },
+      { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 190, originalPrice: 215, packaging: "Bottle", sizeKey: "0.5L" },
     ],
     taglineEn: "Pure Cold-Pressed Copra Oil",
     taglineTa: "இயற்கையாக உலர்த்திய கொப்பரை",
@@ -382,9 +384,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
     reviewCount: 138,
     basePrice: 300,
     sizes: [
-      { label: "1 kg", labelTa: "1 கிலோ", price: 300, originalPrice: 340, packaging: "Bottle", sizeKey: "1kg" },
-      { label: "½ kg", labelTa: "அரை கிலோ (½ kg)", price: 150, originalPrice: 170, packaging: "Bottle", sizeKey: "0.5kg" },
-      { label: "¼ kg", labelTa: "கால் கிலோ (¼ kg)", price: 80, originalPrice: 95, packaging: "Bottle", sizeKey: "0.25kg" },
+      { label: "1 Litre", labelTa: "1 லிட்டர்", price: 300, originalPrice: 340, packaging: "Bottle", sizeKey: "1L" },
+      { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 150, originalPrice: 170, packaging: "Bottle", sizeKey: "0.5L" },
+      { label: "250ml", labelTa: "கால் லிட்டர் (250ml)", price: 80, originalPrice: 95, packaging: "Bottle", sizeKey: "0.25L" },
     ],
     taglineEn: "Pure Traditional Pooja Lamp Oil",
     taglineTa: "தெளிவான சுடர் தரும் விளக்கு எண்ணெய்",
@@ -401,8 +403,8 @@ export const PRODUCTS_DATA: ProductItem[] = [
       { label: "சுடர்", value: "புகையற்ற பிரகாசமான சுடர்" },
       { label: "பயன்பாடு", value: "வீட்டு பூஜை & கோவில் தீபம்" },
     ],
-    wholesaleNotesEn: "Available in 1 kg, ½ kg, and ¼ kg bottles.",
-    wholesaleNotesTa: "1 கிலோ, அரை கிலோ மற்றும் கால் கிலோ பாட்டில்களில்.",
+    wholesaleNotesEn: "Available in 1 Litre, 500ml, and 250ml bottles.",
+    wholesaleNotesTa: "1 லிட்டர், 500ml மற்றும் 250ml பாட்டில்களில்.",
   },
 
   // 9. MUSTARD OIL
@@ -423,9 +425,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
     reviewCount: 98,
     basePrice: 250,
     sizes: [
-      { label: "1 kg", labelTa: "1 கிலோ", price: 250, originalPrice: 285, packaging: "Bottle", sizeKey: "1kg" },
-      { label: "½ kg", labelTa: "அரை கிலோ (½ kg)", price: 125, originalPrice: 145, packaging: "Bottle", sizeKey: "0.5kg" },
-      { label: "¼ kg", labelTa: "கால் கிலோ (¼ kg)", price: 65, originalPrice: 75, packaging: "Bottle", sizeKey: "0.25kg" },
+      { label: "1 Litre", labelTa: "1 லிட்டர்", price: 250, originalPrice: 285, packaging: "Bottle", sizeKey: "1L" },
+      { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 125, originalPrice: 145, packaging: "Bottle", sizeKey: "0.5L" },
+      { label: "250ml", labelTa: "கால் லிட்டர் (250ml)", price: 65, originalPrice: 75, packaging: "Bottle", sizeKey: "0.25L" },
     ],
     taglineEn: "Authentic Wood-Pressed Kadugu Oil",
     taglineTa: "ஊறுகாய் மற்றும் சமையலுக்கு ஏற்றது",
@@ -464,9 +466,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
     reviewCount: 110,
     basePrice: 300,
     sizes: [
-      { label: "1 kg", labelTa: "1 கிலோ", price: 300, originalPrice: 345, packaging: "Bottle", sizeKey: "1kg" },
-      { label: "½ kg", labelTa: "அரை கிலோ (½ kg)", price: 150, originalPrice: 175, packaging: "Bottle", sizeKey: "0.5kg" },
-      { label: "¼ kg", labelTa: "கால் கிலோ (¼ kg)", price: 80, originalPrice: 95, packaging: "Bottle", sizeKey: "0.25kg" },
+      { label: "1 Litre", labelTa: "1 லிட்டர்", price: 300, originalPrice: 345, packaging: "Bottle", sizeKey: "1L" },
+      { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 150, originalPrice: 175, packaging: "Bottle", sizeKey: "0.5L" },
+      { label: "250ml", labelTa: "கால் லிட்டர் (250ml)", price: 80, originalPrice: 95, packaging: "Bottle", sizeKey: "0.25L" },
     ],
     taglineEn: "Natural Agricultural & Herbal Oil",
     taglineTa: "இயற்கை விவசாயம் & தோல் பாதுகாப்பு",
@@ -505,9 +507,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
     reviewCount: 87,
     basePrice: 260,
     sizes: [
-      { label: "1 kg", labelTa: "1 கிலோ", price: 260, originalPrice: 295, packaging: "Bottle", sizeKey: "1kg" },
-      { label: "½ kg", labelTa: "அரை கிலோ (½ kg)", price: 130, originalPrice: 150, packaging: "Bottle", sizeKey: "0.5kg" },
-      { label: "¼ kg", labelTa: "கால் கிலோ (¼ kg)", price: 70, originalPrice: 80, packaging: "Bottle", sizeKey: "0.25kg" },
+      { label: "1 Litre", labelTa: "1 லிட்டர்", price: 260, originalPrice: 295, packaging: "Bottle", sizeKey: "1L" },
+      { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 130, originalPrice: 150, packaging: "Bottle", sizeKey: "0.5L" },
+      { label: "250ml", labelTa: "கால் லிட்டர் (250ml)", price: 70, originalPrice: 80, packaging: "Bottle", sizeKey: "0.25L" },
     ],
     taglineEn: "Traditional Wood-Pressed Iluppai Oil",
     taglineTa: "தீபம் மற்றும் பாரம்பரிய பயன்பாட்டிற்கு",
@@ -524,8 +526,8 @@ export const PRODUCTS_DATA: ProductItem[] = [
       { label: "மூலப்பொருள்", value: "நாட்டு இலுப்பை விதைகள்" },
       { label: "பயன்பாடு", value: "தீபம் மற்றும் வெளிப்புற மசாஜ்" },
     ],
-    wholesaleNotesEn: "Pure unrefined iluppai oil in 1 kg, ½ kg, and ¼ kg.",
-    wholesaleNotesTa: "1 கிலோ, அரை கிலோ மற்றும் கால் கிலோ அளவுகளில்.",
+    wholesaleNotesEn: "Pure unrefined iluppai oil in 1 Litre, 500ml, and 250ml.",
+    wholesaleNotesTa: "1 லிட்டர், 500ml மற்றும் 250ml அளவுகளில்.",
   },
 
   // 12. TOOR DAL (PIGEON PEAS)
@@ -726,7 +728,9 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
     if (selectedSizes[product.id] !== undefined) {
       return selectedSizes[product.id];
     }
-    const oneKgIdx = product.sizes.findIndex((s) => s.sizeKey === "1kg");
+    const oneKgIdx = product.sizes.findIndex(
+      (s) => s.sizeKey === "1kg" || s.sizeKey === "1L"
+    );
     return oneKgIdx !== -1 ? oneKgIdx : 0;
   };
 
@@ -1328,7 +1332,7 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                                 textShadow: "0 1px 1px rgba(0, 0, 0, 0.18)",
                               }}
                             >
-                              <ShoppingBag size={14} strokeWidth={2.2} />
+                              <ShoppingCart size={14} strokeWidth={2.2} />
                               <span>
                                 {isTa
                                   ? `கார்ட்டில் (${existingInCart.quantity})`
@@ -1420,7 +1424,7 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                               "0 4px 12px rgba(158, 111, 27, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.3)";
                           }}
                         >
-                          <ShoppingBag size={15} strokeWidth={2.2} />
+                          <ShoppingCart size={15} strokeWidth={2.2} />
                           <span>{isTa ? "கார்ட்டில் சேர்" : "Add to Cart"}</span>
                         </button>
                       );

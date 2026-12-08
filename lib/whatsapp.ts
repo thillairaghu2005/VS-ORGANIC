@@ -42,7 +42,7 @@ export function createProductOrderUrl({
         ...(quantity ? [`அளவு: ${quantity}`] : []),
         ...(displayedPrice !== undefined ? [`காட்டப்படும் விலை: ₹${displayedPrice}`] : []),
         "",
-        "தயவுசெய்து இருப்பு மற்றும் டெலிவரி விவரங்களை உறுதிப்படுத்தவும். இந்தக் கோரிக்கையை அனுப்ப WhatsApp-இல் Send-ஐ அழுத்தவும்.",
+        "தயவுசெய்து இருப்பு மற்றும் டெலிவரி விவரங்களை உறுதிப்படுத்தவும்.",
       ]
     : [
         "Hello! I am interested in the following product.",
@@ -52,7 +52,7 @@ export function createProductOrderUrl({
         ...(quantity ? [`Quantity: ${quantity}`] : []),
         ...(displayedPrice !== undefined ? [`Displayed Price: ₹${displayedPrice}`] : []),
         "",
-        "Please confirm availability and delivery details. Please press Send in WhatsApp to submit this enquiry.",
+        "Please confirm availability and delivery details.",
       ];
   return createWhatsAppUrl(lines.join("\n"));
 }
@@ -60,8 +60,8 @@ export function createProductOrderUrl({
 export function createGeneralEnquiryUrl(language: "en" | "ta" = "en") {
   return createWhatsAppUrl(
     language === "ta"
-      ? "வணக்கம் VS Organic, தயாரிப்புகள் மற்றும் கிடைக்கும் அளவுகள் பற்றி அறிய விரும்புகிறேன். இந்தக் கோரிக்கையை அனுப்ப WhatsApp-இல் Send-ஐ அழுத்தவும்."
-      : "Hello VS Organic, I would like to ask about your products and available pack sizes. Please press Send in WhatsApp to submit this enquiry."
+      ? "வணக்கம் VS Organic! தயாரிப்புகள் மற்றும் கிடைக்கும் அளவுகள் பற்றி அறிய விரும்புகிறேன்."
+      : "Hello VS Organic! I would like to ask about your products and available pack sizes."
   );
 }
 

@@ -17,7 +17,7 @@ import {
   Sparkles,
   ArrowRight,
   ShieldCheck,
-  ShoppingBag,
+  ShoppingCart,
 } from "lucide-react";
 
 interface NavbarProps {
@@ -388,7 +388,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
                             {isTa ? "மரச்செக்கு கடலை எண்ணெய்" : "Groundnut Oil"}
                           </span>
                           <span style={{ fontSize: "10.5px", color: "#84877E" }}>
-                            0.25L, 0.5L, 1L, 5L & 15kg Tin
+                            250ml, 500ml, 1L, 5L & 15kg Tin
                           </span>
                         </a>
 
@@ -947,7 +947,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
               title={isTa ? "கார்ட் பார்க்க" : "Open Cart"}
               aria-label={isTa ? "கார்ட் பார்க்க" : "Open Cart"}
             >
-              <ShoppingBag size={18} strokeWidth={1.9} />
+              <ShoppingCart size={18} strokeWidth={1.9} />
               {totalItems > 0 && (
                 <span
                   style={{
@@ -1077,7 +1077,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps = {}) {
                   onClick={() => setMobileMenuOpen(false)}
                   style={{ fontSize: "13px", color: "#3D4039", textDecoration: "none" }}
                 >
-                  {isTa ? "கடலை எண்ணெய் (0.5L, 1L, 5L, 16L)" : "Groundnut Oil (0.5L, 1L, 5L, 16L)"}
+                  {isTa ? "கடலை எண்ணெய் (500ml, 1L, 5L, 16L)" : "Groundnut Oil (500ml, 1L, 5L, 16L)"}
                 </a>
                 <a
                   href="#sesame-oil"

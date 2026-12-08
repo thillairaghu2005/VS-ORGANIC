@@ -32,7 +32,8 @@ export default function DualPromoBanners({ onOpenEnquiry }: DualPromoBannersProp
           <div
             className="promo-banner-card"
             style={{
-              backgroundColor: "#F5EFE6",
+              backgroundColor: "#FFFFFF",
+              border: "1px solid #ECE7DD",
               borderRadius: "16px",
               padding: "42px 36px",
               display: "flex",
@@ -87,8 +88,8 @@ export default function DualPromoBanners({ onOpenEnquiry }: DualPromoBannersProp
               <a
                 href={createWhatsAppUrl(
                   language === "ta"
-                    ? "வணக்கம், 15 கிலோ வணிக டின் மற்றும் மொத்த விநியோக விலை விவரங்கள் பெற விரும்புகிறேன். இந்தக் கோரிக்கையை அனுப்ப WhatsApp-இல் Send-ஐ அழுத்தவும்."
-                    : "Hello VS Organic, I would like to enquire about 15kg commercial tins and bulk rates. Please press Send in WhatsApp to submit this enquiry."
+                    ? "வணக்கம் VS Organic! 15 கிலோ / 16 லிட்டர் வணிக டின் மற்றும் மொத்த விநியோக விலை விவரங்கள் பெற விரும்புகிறேன்."
+                    : "Hello VS Organic! I would like to enquire about 15kg / 16L commercial tins and bulk rates."
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

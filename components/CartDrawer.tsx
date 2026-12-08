@@ -4,7 +4,7 @@ import React, { useEffect } from "react";
 import { useCart } from "@/context/CartContext";
 import { useLanguage } from "@/context/LanguageContext";
 import { createCartOrderUrl } from "@/lib/whatsapp";
-import { X, Plus, Minus, Trash2, ShoppingBag } from "lucide-react";
+import { X, Plus, Minus, Trash2, ShoppingCart } from "lucide-react";
 
 export default function CartDrawer() {
   const {
@@ -89,7 +89,7 @@ export default function CartDrawer() {
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <ShoppingBag size={20} strokeWidth={2} color="#9E6F1B" />
+            <ShoppingCart size={20} strokeWidth={2} color="#9E6F1B" />
             <div>
               <h2
                 className="font-serif"
@@ -167,7 +167,7 @@ export default function CartDrawer() {
                   marginBottom: "14px",
                 }}
               >
-                <ShoppingBag size={28} strokeWidth={1.6} color="#9E6F1B" />
+                <ShoppingCart size={28} strokeWidth={1.6} color="#9E6F1B" />
               </div>
               <h3
                 style={{

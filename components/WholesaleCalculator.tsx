@@ -119,10 +119,10 @@ export default function WholesaleCalculator() {
     },
     {
       id: "0.5L_bottle",
-      labelEn: "0.5L Bottle (Case of 24)",
-      labelTa: "அரை லிட்டர் (24 பாட்டில்கள்)",
-      shortEn: "0.5L Case (24 pcs)",
-      shortTa: "0.5L பெட்டி (24)",
+      labelEn: "500ml Bottle (Case of 24)",
+      labelTa: "500ml (24 பாட்டில்கள்)",
+      shortEn: "500ml Case (24 pcs)",
+      shortTa: "500ml பெட்டி (24)",
       badgeEn: "Trial Pack",
       badgeTa: "சோதனை பேக்",
       multiplier: 0.9,
@@ -180,7 +180,7 @@ export default function WholesaleCalculator() {
       ? `*வி.எஸ் ஆர்கானிக் - B2B மொத்த கொள்முதல் விவரம்*\n--------------------------------\n• பொருள்: ${currentProductName}\n• பேக்கிங்: ${currentPackLabel}\n• எண்ணிக்கை: ${quantity} யூனிட்கள்\n• வணிக வகை: ${currentBuyerType}\n• டெலிவரி ஊர்: ${destinationCity}\n${contactNumber ? `• வாடிக்கையாளர் எண்: ${contactNumber}\n` : ""}--------------------------------\n• தோராய மில் விலை: ₹${estimatedSubtotal.toLocaleString("en-IN")} (தள்ளுபடி ${discountPercent}%)\n\nதயவுசெய்து நேரடி மில் ஆலை விலைப்பட்டியல் மற்றும் விநியோக காலத்தை தெரிவிக்கவும்.`
       : `*VS ORGANIC - B2B Wholesale Quotation Enquiry*\n--------------------------------\n• Product: ${currentProductName}\n• Packaging: ${currentPackLabel}\n• Quantity: ${quantity} Units\n• Business Type: ${currentBuyerType}\n• Delivery City: ${destinationCity}\n${contactNumber ? `• Contact: ${contactNumber}\n` : ""}--------------------------------\n• Estimated Quote: ₹${estimatedSubtotal.toLocaleString("en-IN")} (${discountPercent}% Tier Discount Applied)\n\nPlease share official mill quotation, freight schedule, and dispatch timeline.`;
 
-    window.open(createWhatsAppUrl(`${text}\n\nPlease press Send in WhatsApp to submit this enquiry.`), "_blank", "noopener,noreferrer");
+    window.open(createWhatsAppUrl(text), "_blank", "noopener,noreferrer");
   };
 
   return (

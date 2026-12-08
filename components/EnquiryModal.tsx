@@ -46,7 +46,7 @@ export default function EnquiryModal({
   if (!isOpen) return null;
 
   const handleWhatsAppDirect = () => {
-    const text = `VS ORGANIC - Wholesale Enquiry\n\nClient: ${name || "Direct Buyer"}\nStore: ${businessName || "Retailer"}\nPhone: ${phone || "Not specified"}\nCity: ${location || "Not specified"}\n\nRequested product: ${product}\nPackaging: ${pack}\nQuantity: ${quantity} units\n\nPlease share an official wholesale quote. Please press Send in WhatsApp to submit this enquiry.`;
+    const text = `VS ORGANIC - Wholesale Enquiry\n\nClient: ${name || "Direct Buyer"}\nStore: ${businessName || "Retailer"}\nPhone: ${phone || "Not specified"}\nCity: ${location || "Not specified"}\n\nRequested product: ${product}\nPackaging: ${pack}\nQuantity: ${quantity} units\n\nPlease share an official wholesale quote.`;
     window.open(createWhatsAppUrl(text), "_blank", "noopener,noreferrer");
     setSubmitted(true);
   };

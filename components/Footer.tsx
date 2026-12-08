@@ -21,7 +21,7 @@ export default function Footer({}: FooterProps = {}) {
       <footer
         id="contact"
         style={{
-          backgroundColor: "#FAF7F2",
+          backgroundColor: "#FFFFFF",
           borderTop: "1px solid #ECE7DD",
           paddingTop: "36px",
           paddingBottom: "24px",

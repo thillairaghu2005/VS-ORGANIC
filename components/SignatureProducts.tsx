@@ -4,7 +4,7 @@ import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useCart } from "@/context/CartContext";
 import { createProductOrderUrl } from "@/lib/whatsapp";
-import { Sparkles, ShoppingBag, Plus, Minus } from "lucide-react";
+import { Sparkles, ShoppingCart, Plus, Minus } from "lucide-react";
 
 interface SignatureItem {
   id: string;
@@ -23,39 +23,39 @@ interface SignatureItem {
 const SIGNATURE_ITEMS: SignatureItem[] = [
   {
     id: "groundnut-oil",
-    sizeKey: "1kg",
+    sizeKey: "1L",
     nameEn: "Groundnut Oil",
     nameTa: "மரச்செக்கு கடலை எண்ணெய்",
     subEn: "Vaagai Wood-Pressed",
     subTa: "வாகை மரச்செக்கு",
-    variantEn: "1 kg",
-    variantTa: "1 கிலோ",
+    variantEn: "1 Litre",
+    variantTa: "1 லிட்டர்",
     price: 250,
     originalPrice: 300,
     image: "/images/products/groundnut-oil.jpg",
   },
   {
     id: "sesame-oil",
-    sizeKey: "1kg",
+    sizeKey: "1L",
     nameEn: "Sesame Oil",
     nameTa: "மரச்செக்கு நல்லெண்ணெய்",
     subEn: "Karuppu Ellu • Palm Jaggery",
     subTa: "கருப்பு எள் & கருப்பட்டி",
-    variantEn: "1 kg",
-    variantTa: "1 கிலோ",
+    variantEn: "1 Litre",
+    variantTa: "1 லிட்டர்",
     price: 330,
     originalPrice: 380,
     image: "/images/products/sesame-oil.jpg",
   },
   {
     id: "coconut-oil",
-    sizeKey: "1kg",
+    sizeKey: "1L",
     nameEn: "Coconut Oil",
     nameTa: "மரச்செக்கு தேங்காய் எண்ணெய்",
     subEn: "Sulphur-Free Sun-Dried Copra",
     subTa: "சல்பர் இல்லாத கொப்பரை",
-    variantEn: "1 kg",
-    variantTa: "1 கிலோ",
+    variantEn: "1 Litre",
+    variantTa: "1 லிட்டர்",
     price: 380,
     originalPrice: 430,
     image: "/images/products/coconut-oil.jpg",
@@ -99,7 +99,7 @@ export default function SignatureProducts() {
       style={{
         paddingTop: "56px",
         paddingBottom: "56px",
-        backgroundColor: "#FAF8F5",
+        backgroundColor: "#FFFFFF",
         borderBottom: "1px solid #ECE7DD",
       }}
     >
@@ -189,7 +189,7 @@ export default function SignatureProducts() {
                     aspectRatio: "1 / 1",
                     borderRadius: "12px",
                     overflow: "hidden",
-                    backgroundColor: "#FAF8F5",
+                    backgroundColor: "#FFFFFF",
                     marginBottom: "12px",
                   }}
                 >
@@ -277,7 +277,7 @@ export default function SignatureProducts() {
                       fontSize: "11px",
                       fontWeight: 700,
                       color: "#555750",
-                      backgroundColor: "#FAF8F5",
+                      backgroundColor: "#FFFFFF",
                       border: "1px solid #ECE7DD",
                       padding: "2px 8px",
                       borderRadius: "6px",
@@ -353,7 +353,7 @@ export default function SignatureProducts() {
                           gap: "5px",
                         }}
                       >
-                        <ShoppingBag size={13} strokeWidth={2.2} />
+                        <ShoppingCart size={13} strokeWidth={2.2} />
                         <span>
                           {isTa
                             ? `கார்ட்டில் (${existingInCart.quantity})`
@@ -420,7 +420,7 @@ export default function SignatureProducts() {
                           "0 4px 12px rgba(158, 111, 27, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.3)",
                       }}
                     >
-                      <ShoppingBag size={14} strokeWidth={2.2} />
+                      <ShoppingCart size={14} strokeWidth={2.2} />
                       <span>{isTa ? "கார்ட்டில் சேர்" : "Add to Cart"}</span>
                     </button>
                   )}

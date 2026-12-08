@@ -69,8 +69,8 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
       highlightEn: "Cold-pressed below 45°C in traditional Vaagai wooden chekkus. Unrefined & unbleached.",
       highlightTa: "பாரம்பரிய வாகை மரச்செக்கில் பிழியப்பட்ட தூய கடலை எண்ணெய்.",
       image: "/images/products/groundnut-oil.jpg",
-      qualityEn: "₹250 / kg • ₹125 / ½ kg",
-      qualityTa: "₹250 / 1 கிலோ • ₹125 / அரை கிலோ",
+      qualityEn: "₹250 / Litre • ₹125 / 500ml • ₹1250 / 5 Litre",
+      qualityTa: "₹250 / 1 லிட்டர் • ₹125 / 500ml • ₹1250 / 5 லிட்டர்",
     },
     {
       id: "sesame-oil",
@@ -81,8 +81,8 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
       highlightEn: "Native black sesame seeds slowly crushed with pure palm jaggery for authentic aroma.",
       highlightTa: "நாட்டு கருப்பு எள்ளுடன் தூய பனைவெல்லம் சேர்த்து பிழியப்பட்ட மரச்செக்கு நல்லெண்ணெய்.",
       image: "/images/products/sesame-oil.jpg",
-      qualityEn: "₹330 / kg • ₹170 / ½ kg",
-      qualityTa: "₹330 / 1 கிலோ • ₹170 / அரை கிலோ",
+      qualityEn: "₹330 / Litre • ₹175 / 500ml • ₹1599 / 5 Litre",
+      qualityTa: "₹330 / 1 லிட்டர் • ₹175 / 500ml • ₹1599 / 5 லிட்டர்",
     },
     {
       id: "coconut-oil",
@@ -93,8 +93,8 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
       highlightEn: "100% sulphur-free copra cold-pressed without synthetic bleaches. Rich in natural lauric acid.",
       highlightTa: "இயற்கையாக உலர்த்தப்பட்ட கந்தகமில்லா கொப்பரையில் இருந்து எடுக்கப்படும் தேங்காய் எண்ணெய்.",
       image: "/images/products/coconut-oil.jpg",
-      qualityEn: "₹380 / kg • ₹190 / ½ kg",
-      qualityTa: "₹380 / 1 கிலோ • ₹190 / அரை கிலோ",
+      qualityEn: "₹380 / Litre • ₹190 / 500ml",
+      qualityTa: "₹380 / 1 லிட்டர் • ₹190 / 500ml",
     },
     {
       id: "lamp-oil",
@@ -105,8 +105,8 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
       highlightEn: "Pure traditional pooja lamp oil formulated for a bright, steady, low-soot sacred flame.",
       highlightTa: "தினசரி பூஜை மற்றும் கோவில் தீபங்களுக்கு ஏற்ற புகையற்ற பிரகாசமான விளக்கு எண்ணெய்.",
       image: "/images/products/deepam-oil.jpg",
-      qualityEn: "₹300 / kg • ₹150 / ½ kg • ₹80 / ¼ kg",
-      qualityTa: "₹300 / 1 கிலோ • ₹150 / அரை கிலோ • ₹80 / கால் கிலோ",
+      qualityEn: "₹300 / Litre • ₹150 / 500ml • ₹80 / 250ml",
+      qualityTa: "₹300 / 1 லிட்டர் • ₹150 / 500ml • ₹80 / 250ml",
     },
     {
       id: "mustard-oil",
@@ -117,8 +117,8 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
       highlightEn: "Extracted from high-grade black mustard seeds at low temperatures. Ideal for pickles and curries.",
       highlightTa: "உயர்தர கருங்கடுகு விதைகளை மரச்செக்கில் பிழிந்து வடிக்கப்பட்ட சுத்தமான கடுகு எண்ணெய்.",
       image: "/images/products/mustard-oil.jpg",
-      qualityEn: "₹250 / kg • ₹125 / ½ kg • ₹65 / ¼ kg",
-      qualityTa: "₹250 / 1 கிலோ • ₹125 / அரை கிலோ • ₹65 / கால் கிலோ",
+      qualityEn: "₹250 / Litre • ₹125 / 500ml • ₹65 / 250ml",
+      qualityTa: "₹250 / 1 லிட்டர் • ₹125 / 500ml • ₹65 / 250ml",
     },
     {
       id: "neem-oil",
@@ -129,8 +129,8 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
       highlightEn: "Extracted from native sun-dried neem seeds without solvents. Ideal for organic farming & herbal care.",
       highlightTa: "நாட்டு வேப்பங்கொட்டைகளை மரச்செக்கில் பிழிந்து தயாரிக்கப்பட்ட தூய வேப்பெண்ணெய்.",
       image: "/images/products/neem-oil.jpg",
-      qualityEn: "₹300 / kg • ₹150 / ½ kg • ₹80 / ¼ kg",
-      qualityTa: "₹300 / 1 கிலோ • ₹150 / அரை கிலோ • ₹80 / கால் கிலோ",
+      qualityEn: "₹300 / Litre • ₹150 / 500ml • ₹80 / 250ml",
+      qualityTa: "₹300 / 1 லிட்டர் • ₹150 / 500ml • ₹80 / 250ml",
     },
     {
       id: "mahua-oil",
@@ -141,8 +141,8 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
       highlightEn: "Pressed from wild mahua (iluppai) seeds in wooden chekkus for sacred lamps and traditional care.",
       highlightTa: "காட்டு இலுப்பை விதைகளை பாரம்பரிய மரச்செக்கில் பிழிந்து எடுக்கப்பட்ட சுத்தமான இலுப்பை எண்ணெய்.",
       image: "/images/products/mahua-oil.jpg",
-      qualityEn: "₹260 / kg • ₹130 / ½ kg • ₹70 / ¼ kg",
-      qualityTa: "₹260 / 1 கிலோ • ₹130 / அரை கிலோ • ₹70 / கால் கிலோ",
+      qualityEn: "₹260 / Litre • ₹130 / 500ml • ₹70 / 250ml",
+      qualityTa: "₹260 / 1 லிட்டர் • ₹130 / 500ml • ₹70 / 250ml",
     },
     {
       id: "thovuram-parupu",
@@ -202,7 +202,7 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
       className="hero-full-view-section"
       style={{
         position: "relative",
-        backgroundColor: "#FAF7F2",
+        backgroundColor: "#FFFFFF",
         width: "100%",
         overflowX: "hidden",
         paddingTop: "16px",
@@ -229,7 +229,7 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
             left: 0,
             bottom: 0,
             width: "60px",
-            background: "linear-gradient(to right, #FAF7F2 10%, rgba(250, 247, 242, 0) 100%)",
+            background: "linear-gradient(to right, #FFFFFF 10%, rgba(255, 255, 255, 0) 100%)",
             zIndex: 4,
             pointerEvents: "none",
           }}
@@ -241,7 +241,7 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
             right: 0,
             bottom: 0,
             width: "60px",
-            background: "linear-gradient(to left, #FAF7F2 10%, rgba(250, 247, 242, 0) 100%)",
+            background: "linear-gradient(to left, #FFFFFF 10%, rgba(255, 255, 255, 0) 100%)",
             zIndex: 4,
             pointerEvents: "none",
           }}
@@ -281,7 +281,7 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
                   position: "relative",
                   width: "100%",
                   aspectRatio: "1 / 1",
-                  backgroundColor: "#FAF7F2",
+                  backgroundColor: "#FFFFFF",
                   overflow: "hidden",
                 }}
               >

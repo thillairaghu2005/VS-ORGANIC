@@ -234,7 +234,7 @@ export default function BranchesSection() {
   const handleWhatsAppBranch = (branch: Branch) => {
     const text = isTa
       ? `வணக்கம்! வி.எஸ் ஆர்கானிக் கிளை: ${branch.nameTa} (${branch.cityTa}). சில்லறை / மொத்த டின் இருப்பு மற்றும் விநியோக விவரங்களை அறிய விரும்புகிறேன்.`
-      : `Hello! I would like to inquire about current stock, retail packs, and commercial 15kg tins at VS Organic: ${branch.nameEn} (${branch.cityEn}).`;
+      : `Hello! I would like to inquire about current stock, retail packs, and 15kg / 16L commercial tins at VS Organic: ${branch.nameEn} (${branch.cityEn}).`;
     window.open(`https://wa.me/91${branch.contact}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
@@ -244,7 +244,7 @@ export default function BranchesSection() {
       style={{
         paddingTop: "76px",
         paddingBottom: "84px",
-        backgroundColor: "#FAF7F2",
+        backgroundColor: "#FFFFFF",
         borderTop: "1px solid #ECE7DD",
         borderBottom: "1px solid #ECE7DD",
       }}
@@ -367,10 +367,10 @@ export default function BranchesSection() {
             </div>
             <div>
               <span style={{ fontSize: "19px", fontWeight: 800, color: "#141612", lineHeight: 1.1, display: "block" }}>
-                4 Bengaluru
+                {isTa ? "1 பெங்களூரு" : "1 Bengaluru"}
               </span>
               <span style={{ fontSize: "11.5px", color: "#6B6E66" }}>
-                {isTa ? "மத்திய & சில்லறை கிளைகள்" : "Yeshwanthpur, Jayanagar"}
+                {isTa ? "கே.ஆர்.புரம் கிளை" : "KR Puram Branch"}
               </span>
             </div>
           </div>
@@ -620,7 +620,7 @@ export default function BranchesSection() {
                   {/* Operational Focus Box */}
                   <div
                     style={{
-                      backgroundColor: "#FAF7F2",
+                      backgroundColor: "#FFFFFF",
                       borderRadius: "10px",
                       padding: "12px 14px",
                       border: "1px solid #EDE8DE",
@@ -760,7 +760,7 @@ export default function BranchesSection() {
               <p style={{ fontSize: "12px", color: "#6B6E66", margin: 0 }}>
                 {isTa
                   ? "மாநில எல்லைகளுக்கு இடையே இடைவிடாத விநியோகம் • 15kg டின் மொத்த ஆர்டர்கள் 24 முதல் 48 மணி நேரத்தில் வந்து சேரும்."
-                  : "Seamless logistics bridging Salem extraction with Yeshwanthpur APMC Yard & retail stores within 24-48 hours."}
+                  : "Seamless logistics bridging Salem extraction with Bengaluru KR Puram & retail stores within 24-48 hours."}
               </p>
             </div>
           </div>
@@ -769,7 +769,7 @@ export default function BranchesSection() {
             <span
               style={{
                 padding: "6px 14px",
-                backgroundColor: "#FAF7F2",
+                backgroundColor: "#FFFFFF",
                 border: "1px solid #ECE7DD",
                 borderRadius: "20px",
                 fontSize: "11.5px",
