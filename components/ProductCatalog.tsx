@@ -1065,7 +1065,7 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                   <div
                     style={{
                       width: "100%",
-                      height: "230px",
+                      aspectRatio: "1 / 1",
                       backgroundColor: "#FAF8F5",
                       borderRadius: "10px",
                       marginBottom: "16px",

@@ -280,7 +280,7 @@ export default function Hero({ onOpenEnquiry }: HeroProps) {
                 style={{
                   position: "relative",
                   width: "100%",
-                  height: "290px",
+                  aspectRatio: "1 / 1",
                   backgroundColor: "#FAF7F2",
                   overflow: "hidden",
                 }}
