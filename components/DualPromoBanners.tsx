@@ -117,12 +117,12 @@ export default function DualPromoBanners({ onOpenEnquiry }: DualPromoBannersProp
               </a>
             </div>
 
-            {/* Right illustration of 15kg Wholesale Tin */}
+            {/* Right illustration of 15kg / 16L Wholesale Tin */}
             <div
               className="promo-banner-art"
               style={{
-                width: "120px",
-                height: "170px",
+                width: "210px",
+                height: "190px",
                 flexShrink: 0,
                 display: "flex",
                 alignItems: "center",
@@ -130,16 +130,139 @@ export default function DualPromoBanners({ onOpenEnquiry }: DualPromoBannersProp
                 zIndex: 1,
               }}
             >
-              <svg width="110" height="150" viewBox="0 0 110 150" fill="none">
-                <ellipse cx="55" cy="142" rx="42" ry="6" fill="#201C17" fillOpacity="0.1" />
-                <rect x="18" y="30" width="74" height="110" rx="8" fill="#E8E5DD" stroke="#B8B4AA" strokeWidth="1.2" />
-                <line x1="18" y1="60" x2="92" y2="60" stroke="#FFFFFF" strokeWidth="1" />
-                <line x1="18" y1="105" x2="92" y2="105" stroke="#FFFFFF" strokeWidth="1" />
-                <path d="M36 30 C36 14, 74 14, 74 30" stroke="#8A877E" strokeWidth="3.5" strokeLinecap="round" fill="none" />
-                <rect x="66" y="22" width="18" height="9" rx="2" fill="#DF9F28" />
-                <rect x="28" y="68" width="54" height="34" rx="4" fill="#FFFFFF" />
-                <text x="55" y="80" textAnchor="middle" fill="#141612" fontSize="5.5" fontWeight="800">VS ORGANIC</text>
-                <text x="55" y="92" textAnchor="middle" fill="#9E6F1B" fontSize="8" fontWeight="900">16L TIN</text>
+              <svg width="200" height="186" viewBox="0 0 200 186" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="tinBodyGrad" x1="36" y1="38" x2="154" y2="164" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#F4F2EC" />
+                    <stop offset="28%" stopColor="#E4E0D5" />
+                    <stop offset="55%" stopColor="#FAF8F3" />
+                    <stop offset="82%" stopColor="#D6D1C4" />
+                    <stop offset="100%" stopColor="#C3BDB0" />
+                  </linearGradient>
+                  <linearGradient id="tinSideGrad" x1="142" y1="38" x2="164" y2="164" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#CFC9BC" />
+                    <stop offset="50%" stopColor="#B8B2A4" />
+                    <stop offset="100%" stopColor="#9E988B" />
+                  </linearGradient>
+                  <linearGradient id="tinTopGrad" x1="42" y1="26" x2="158" y2="42" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#FAF8F4" />
+                    <stop offset="100%" stopColor="#DCD7CA" />
+                  </linearGradient>
+                  <linearGradient id="goldCapGrad" x1="112" y1="16" x2="136" y2="30" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#F5C451" />
+                    <stop offset="55%" stopColor="#D99B26" />
+                    <stop offset="100%" stopColor="#9E6F1B" />
+                  </linearGradient>
+                  <linearGradient id="oilDropGrad" x1="164" y1="108" x2="184" y2="156" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#F7CA5C" />
+                    <stop offset="60%" stopColor="#D99B26" />
+                    <stop offset="100%" stopColor="#9E6F1B" />
+                  </linearGradient>
+                  <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stopColor="#141612" stopOpacity="0.18" />
+                    <stop offset="100%" stopColor="#141612" stopOpacity="0" />
+                  </radialGradient>
+                </defs>
+
+                {/* Soft Studio Contact Shadow */}
+                <ellipse cx="102" cy="171" rx="68" ry="9" fill="url(#floorShadow)" />
+
+                {/* Top Metal Handle */}
+                <path
+                  d="M72 30 C72 13, 108 13, 108 30"
+                  stroke="#7D7970"
+                  strokeWidth="4.5"
+                  strokeLinecap="round"
+                  fill="none"
+                />
+                <path
+                  d="M74 29 C74 16, 106 16, 106 29"
+                  stroke="#D8D4C9"
+                  strokeWidth="1.4"
+                  strokeLinecap="round"
+                  fill="none"
+                />
+
+                {/* 3D Tin Top Lid */}
+                <path
+                  d="M44 38 L58 29 L154 29 L142 38 Z"
+                  fill="url(#tinTopGrad)"
+                  stroke="#BDB7AA"
+                  strokeWidth="1"
+                />
+
+                {/* Golden Tamper-Proof Spout Cap */}
+                <rect x="114" y="21" width="22" height="10" rx="2.5" fill="url(#goldCapGrad)" stroke="#8F6315" strokeWidth="0.8" />
+                <line x1="118" y1="22" x2="118" y2="30" stroke="#FFF2C6" strokeWidth="0.8" strokeOpacity="0.6" />
+                <line x1="125" y1="22" x2="125" y2="30" stroke="#FFF2C6" strokeWidth="0.8" strokeOpacity="0.6" />
+                <line x1="132" y1="22" x2="132" y2="30" stroke="#FFF2C6" strokeWidth="0.8" strokeOpacity="0.6" />
+
+                {/* 3D Tin Right Side Panel */}
+                <path
+                  d="M142 38 L154 29 L154 155 L142 166 Z"
+                  fill="url(#tinSideGrad)"
+                  stroke="#ABA598"
+                  strokeWidth="1"
+                />
+
+                {/* Main Front Tin Body */}
+                <rect
+                  x="42"
+                  y="38"
+                  width="100"
+                  height="128"
+                  rx="4"
+                  fill="url(#tinBodyGrad)"
+                  stroke="#B8B2A4"
+                  strokeWidth="1.2"
+                />
+
+                {/* Vertical Specular Sheen */}
+                <rect x="49" y="42" width="12" height="120" rx="2" fill="#FFFFFF" fillOpacity="0.45" />
+
+                {/* Embossed Horizontal Structural Ribs */}
+                <line x1="43" y1="62" x2="141" y2="62" stroke="#B5AFA2" strokeWidth="1.2" />
+                <line x1="43" y1="63.5" x2="141" y2="63.5" stroke="#FFFFFF" strokeWidth="1" strokeOpacity="0.85" />
+                <line x1="43" y1="142" x2="141" y2="142" stroke="#B5AFA2" strokeWidth="1.2" />
+                <line x1="43" y1="143.5" x2="141" y2="143.5" stroke="#FFFFFF" strokeWidth="1" strokeOpacity="0.85" />
+
+                {/* Branded Front Label */}
+                <rect
+                  x="52"
+                  y="73"
+                  width="80"
+                  height="58"
+                  rx="6"
+                  fill="#FFFFFF"
+                  stroke="#E5DEC9"
+                  strokeWidth="1"
+                />
+                <rect x="52" y="73" width="80" height="5" rx="2" fill="#9E6F1B" />
+                <text x="92" y="92" textAnchor="middle" fill="#141612" fontSize="8" fontWeight="800" letterSpacing="0.8">
+                  VS ORGANIC
+                </text>
+                <line x1="64" y1="97" x2="120" y2="97" stroke="#ECE6D8" strokeWidth="1" />
+                <text x="92" y="111" textAnchor="middle" fill="#9E6F1B" fontSize="11.5" fontWeight="900">
+                  16L / 15KG
+                </text>
+                <text x="92" y="123" textAnchor="middle" fill="#6B6E66" fontSize="6" fontWeight="700" letterSpacing="0.6">
+                  COLD-PRESSED TIN
+                </text>
+
+                {/* Golden Oil Droplet Accent */}
+                <path
+                  d="M168 112 C168 112, 182 130, 182 141 C182 149, 175.8 155, 168 155 C160.2 155, 154 149, 154 141 C154 130, 168 112, 168 112 Z"
+                  fill="url(#oilDropGrad)"
+                  stroke="#9E6F1B"
+                  strokeWidth="0.9"
+                />
+                <path
+                  d="M163 137 C162 142, 164 146, 167 148"
+                  stroke="#FFF4CC"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  fill="none"
+                />
               </svg>
             </div>
           </div>
@@ -163,12 +286,12 @@ export default function DualPromoBanners({ onOpenEnquiry }: DualPromoBannersProp
             max-width: 68% !important;
           }
           .promo-banner-art {
-            width: 85px !important;
-            height: 125px !important;
+            width: 110px !important;
+            height: 102px !important;
           }
           .promo-banner-art svg {
-            width: 80px !important;
-            height: 110px !important;
+            width: 108px !important;
+            height: 100px !important;
           }
         }
       `}</style>

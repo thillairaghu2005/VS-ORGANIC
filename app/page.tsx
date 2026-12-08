@@ -11,6 +11,8 @@ import SignatureProducts from "@/components/SignatureProducts";
 import ProductCatalog from "@/components/ProductCatalog";
 import DualPromoBanners from "@/components/DualPromoBanners";
 import BranchesSection from "@/components/BranchesSection";
+import OrganicFamilySection from "@/components/OrganicFamilySection";
+import ReviewsSection from "@/components/ReviewsSection";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 
@@ -46,8 +48,14 @@ function HomeContent() {
       {/* 4. Dual Promo Banners */}
       <DualPromoBanners />
 
-      {/* 5. 10 Branches Network (Bengaluru & South India) */}
+      {/* 5. 9 Branches Network (Chennai, TN & Bengaluru) */}
       <BranchesSection />
+
+      {/* 5.25 Our Organic Family Stats */}
+      <OrganicFamilySection />
+
+      {/* 5.5 Customer Reviews */}
+      <ReviewsSection />
 
       {/* 6. Comprehensive Footer with Direct WhatsApp Desk */}
       <Footer />
