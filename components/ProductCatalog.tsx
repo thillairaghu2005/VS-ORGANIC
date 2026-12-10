@@ -366,11 +366,11 @@ export const PRODUCTS_DATA: ProductItem[] = [
     wholesaleNotesTa: "செயற்கை வாசனை திரவியம் இல்லாதது.",
   },
 
-  // 8. LAMP OIL (VILAKKU ENNAI)
+  // 8. DEEPAM OIL (AMANAKKU VILAKKU ENNAI)
   {
     id: "lamp-oil",
-    nameEn: "Lamp Oil",
-    nameTa: "விளக்கு எண்ணெய்",
+    nameEn: "Deepam Oil",
+    nameTa: "ஆமணக்கு விளக்கு எண்ணெய்",
     category: "oil",
     brand: "VS Organic Heritage",
     brandTa: "வி.எஸ் பாரம்பரியம்",
@@ -388,12 +388,12 @@ export const PRODUCTS_DATA: ProductItem[] = [
       { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 150, originalPrice: 170, packaging: "Bottle", sizeKey: "0.5L" },
       { label: "250ml", labelTa: "கால் லிட்டர் (250ml)", price: 80, originalPrice: 95, packaging: "Bottle", sizeKey: "0.25L" },
     ],
-    taglineEn: "Pure Traditional Pooja Lamp Oil",
-    taglineTa: "தெளிவான சுடர் தரும் விளக்கு எண்ணெய்",
+    taglineEn: "Pure Traditional Pooja Deepam Oil",
+    taglineTa: "தெளிவான சுடர் தரும் ஆமணக்கு விளக்கு எண்ணெய்",
     descEn:
-      "Traditional pure lamp oil crafted for daily home poojas and temple diyas. Burns steadily with a bright, low-soot sacred flame.",
+      "Traditional pure deepam oil crafted for daily home poojas and temple diyas. Burns steadily with a bright, low-soot sacred flame.",
     descTa:
-      "தினசரி பூஜை மற்றும் கோவில் தீபங்களுக்கு ஏற்ற வகையில் தயாரிக்கப்பட்ட தூய விளக்கு எண்ணெய். புகையற்ற பிரகாசமான சுடர் தரும்.",
+      "தினசரி பூஜை மற்றும் கோவில் தீபங்களுக்கு ஏற்ற வகையில் தயாரிக்கப்பட்ட தூய ஆமணக்கு விளக்கு எண்ணெய். புகையற்ற பிரகாசமான சுடர் தரும்.",
     packagingTypes: ["Bottle"],
     specsEn: [
       { label: "Flame", value: "Steady & Low-Soot" },
@@ -416,10 +416,10 @@ export const PRODUCTS_DATA: ProductItem[] = [
     brand: "VS Organic Heritage",
     brandTa: "வி.எஸ் பாரம்பரியம்",
     image: "/images/products/mustard-oil.jpg",
-    subEn: "Cold-Pressed Kadugu Ennai (Kachi Ghani)",
-    subTa: "மரச்செக்கு கார கடுகு எண்ணெய்",
-    badge: "COLD PRESSED",
-    badgeTa: "மரச்செக்கு",
+    subEn: "Pure Traditional Kadugu Ennai",
+    subTa: "சுத்தமான கார கடுகு எண்ணெய்",
+    badge: "PURE OIL",
+    badgeTa: "தூய எண்ணெய்",
     badgeType: "gold",
     rating: 4.8,
     reviewCount: 98,
@@ -429,22 +429,22 @@ export const PRODUCTS_DATA: ProductItem[] = [
       { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 125, originalPrice: 145, packaging: "Bottle", sizeKey: "0.5L" },
       { label: "250ml", labelTa: "கால் லிட்டர் (250ml)", price: 65, originalPrice: 75, packaging: "Bottle", sizeKey: "0.25L" },
     ],
-    taglineEn: "Authentic Wood-Pressed Kadugu Oil",
+    taglineEn: "Authentic Pure Kadugu Oil",
     taglineTa: "ஊறுகாய் மற்றும் சமையலுக்கு ஏற்றது",
     descEn:
-      "Extracted from high-grade black mustard seeds at low temperatures. Natural sharp pungency, high smoke point, ideal for pickles and curries.",
+      "Extracted from high-grade black mustard seeds without chemical refining. Natural sharp pungency, high smoke point, ideal for pickles and curries.",
     descTa:
-      "உயர்தர கருங்கடுகு விதைகளை மரச்செக்கில் பிழிந்து எடுக்கப்பட்ட சுத்தமான கடுகு எண்ணெய். ஊறுகாய் மற்றும் தாளிப்புக்கு சிறந்தது.",
+      "உயர்தர கருங்கடுகு விதைகளிலிருந்து எடுக்கப்பட்ட சுத்தமான கடுகு எண்ணெய். ஊறுகாய் மற்றும் தாளிப்புக்கு சிறந்தது.",
     packagingTypes: ["Bottle"],
     specsEn: [
-      { label: "Type", value: "Kachi Ghani Black Mustard" },
+      { label: "Type", value: "Pure Black Mustard Oil" },
       { label: "Best For", value: "Pickles, Tadka & Body Massage" },
     ],
     specsTa: [
       { label: "வகை", value: "தூய கருங்கடுகு எண்ணெய்" },
       { label: "பயன்பாடு", value: "ஊறுகாய், சமையல் & மசாஜ்" },
     ],
-    wholesaleNotesEn: "Pure single-seed cold-pressed extraction.",
+    wholesaleNotesEn: "Pure single-seed unrefined extraction.",
     wholesaleNotesTa: "கலப்படமற்ற தூய கடுகு எண்ணெய்.",
   },
 
@@ -457,8 +457,8 @@ export const PRODUCTS_DATA: ProductItem[] = [
     brand: "VS Farm Direct",
     brandTa: "வி.எஸ் விவசாய நேரடி",
     image: "/images/products/neem-oil.jpg",
-    subEn: "Cold-Pressed Veppennai",
-    subTa: "சுத்தமான மரச்செக்கு வேப்பெண்ணெய்",
+    subEn: "Pure Traditional Veppennai",
+    subTa: "சுத்தமான வேப்பெண்ணெய்",
     badge: "100% PURE",
     badgeTa: "100% தூயது",
     badgeType: "gold",
@@ -473,16 +473,16 @@ export const PRODUCTS_DATA: ProductItem[] = [
     taglineEn: "Natural Agricultural & Herbal Oil",
     taglineTa: "இயற்கை விவசாயம் & தோல் பாதுகாப்பு",
     descEn:
-      "Cold-pressed from sun-dried native neem kernels without solvents. Ideal for organic garden pest protection, herbal care, and lamps.",
+      "Extracted from sun-dried native neem kernels without solvents. Ideal for organic garden pest protection, herbal care, and lamps.",
     descTa:
-      "நாட்டு வேப்பங்கொட்டைகளை மரச்செக்கில் பிழிந்து தயாரிக்கப்பட்ட தூய வேப்பெண்ணெய். இயற்கை விவசாயம் மற்றும் மூலிகை பயன்பாட்டிற்கு உகந்தது.",
+      "நாட்டு வேப்பங்கொட்டைகளிலிருந்து தயாரிக்கப்பட்ட தூய வேப்பெண்ணெய். இயற்கை விவசாயம் மற்றும் மூலிகை பயன்பாட்டிற்கு உகந்தது.",
     packagingTypes: ["Bottle"],
     specsEn: [
-      { label: "Extraction", value: "Cold-Pressed Neem Seed" },
+      { label: "Source", value: "Native Neem Seed" },
       { label: "Best For", value: "Organic Gardening & Herbal Care" },
     ],
     specsTa: [
-      { label: "உற்பத்தி", value: "மரச்செக்கு வேப்பங்கொட்டை" },
+      { label: "மூலப்பொருள்", value: "நாட்டு வேப்பங்கொட்டை" },
       { label: "பயன்பாடு", value: "மாடித் தோட்டம் & இயற்கை விவசாயம்" },
     ],
     wholesaleNotesEn: "Zero synthetic emulsifiers or solvents.",
@@ -498,8 +498,8 @@ export const PRODUCTS_DATA: ProductItem[] = [
     brand: "VS Organic Heritage",
     brandTa: "வி.எஸ் பாரம்பரியம்",
     image: "/images/products/mahua-oil.jpg",
-    subEn: "Cold-Pressed Iluppai Ennai",
-    subTa: "பாரம்பரிய மரச்செக்கு இலுப்பை எண்ணெய்",
+    subEn: "Pure Traditional Iluppai Ennai",
+    subTa: "பாரம்பரிய இலுப்பை எண்ணெய்",
     badge: "HERITAGE",
     badgeTa: "பாரம்பரியம்",
     badgeType: "gold",
@@ -511,12 +511,12 @@ export const PRODUCTS_DATA: ProductItem[] = [
       { label: "500ml", labelTa: "அரை லிட்டர் (500ml)", price: 130, originalPrice: 150, packaging: "Bottle", sizeKey: "0.5L" },
       { label: "250ml", labelTa: "கால் லிட்டர் (250ml)", price: 70, originalPrice: 80, packaging: "Bottle", sizeKey: "0.25L" },
     ],
-    taglineEn: "Traditional Wood-Pressed Iluppai Oil",
+    taglineEn: "Traditional Pure Iluppai Oil",
     taglineTa: "தீபம் மற்றும் பாரம்பரிய பயன்பாட்டிற்கு",
     descEn:
-      "Pressed from wild mahua (iluppai) seeds in traditional wooden chekkus. Widely valued for sacred lamps, Siddha remedies, and joint care.",
+      "Extracted from wild mahua (iluppai) seeds without chemical refining. Widely valued for sacred lamps, Siddha remedies, and joint care.",
     descTa:
-      "காட்டு இலுப்பை விதைகளை பாரம்பரிய மரச்செக்கில் பிழிந்து எடுக்கப்பட்ட சுத்தமான இலுப்பை எண்ணெய். தீபம் மற்றும் சித்த மருத்துவ பயன்பாட்டிற்கு சிறந்தது.",
+      "காட்டு இலுப்பை விதைகளிலிருந்து எடுக்கப்பட்ட சுத்தமான இலுப்பை எண்ணெய். தீபம் மற்றும் சித்த மருத்துவ பயன்பாட்டிற்கு சிறந்தது.",
     packagingTypes: ["Bottle"],
     specsEn: [
       { label: "Source", value: "Wild Mahua Seeds" },
@@ -989,11 +989,20 @@ export default function ProductCatalog({}: ProductCatalogProps = {}) {
                 ((currentSize.originalPrice - currentSize.price) / currentSize.originalPrice) * 100
               );
 
+              const isWoodPressedOil =
+                product.id === "groundnut-oil" ||
+                product.id === "sesame-oil" ||
+                product.id === "coconut-oil";
+
               const packagingTag =
                 product.category === "oil"
-                  ? isTa
-                    ? "மரச்செக்கு எண்ணெய்"
-                    : "Cold Wood-Pressed"
+                  ? isWoodPressedOil
+                    ? isTa
+                      ? "மரச்செக்கு எண்ணெய்"
+                      : "Cold Wood-Pressed"
+                    : isTa
+                    ? "தூய பாரம்பரிய எண்ணெய்"
+                    : "Pure Traditional Oil"
                   : product.category === "essential"
                   ? isTa
                     ? "இயற்கை இனிப்பு"

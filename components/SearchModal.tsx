@@ -62,7 +62,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
     "Groundnut Oil - கடலை எண்ணெய்",
     "Sesame Oil (Gingelly Oil) - நல்லெண்ணெய்",
     "Coconut Oil - தேங்காய் எண்ணெய்",
-    "Lamp Oil - விளக்கு எண்ணெய்",
+    "Deepam Oil - ஆமணக்கு விளக்கு எண்ணெய்",
     "Mustard Oil - கடுகு எண்ணெய்",
     "Neem Oil - வேப்ப எண்ணெய்",
     "Mahua Oil (Iluppai Oil) - இலுப்பை எண்ணெய்",

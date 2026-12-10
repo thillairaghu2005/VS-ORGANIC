@@ -173,7 +173,7 @@ const BRANCHES_DATA: Branch[] = [
     contact: "9150766377",
     timingsEn: "Mon – Sun: 8:30 AM – 8:30 PM",
     timingsTa: "திங்கள் – ஞாயிறு: காலை 8:30 – இரவு 8:30",
-    focusEn: "OMR corridor retail store offering fresh chekku oils, lamp oil, jaggery, and cow ghee.",
+    focusEn: "OMR corridor retail store offering fresh chekku oils, deepam oil, jaggery, and cow ghee.",
     focusTa: "OMR சாலையில் மரச்செக்கு எண்ணெய், தீப எண்ணெய், கருப்பட்டி மற்றும் பசு நெய் விற்பனை.",
     badge: "SUB BRANCH",
     badgeTa: "துணை கிளை",
